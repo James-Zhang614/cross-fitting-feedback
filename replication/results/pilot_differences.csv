@@ -1,0 +1,13 @@
+law,first,second,difference,difference_se
+chi2,Reciprocal pairs,Cycle,1.01083,0.0113898
+chi2,Conventional,"Fresh, three folds",0.52795,0.0113654
+chi2,"Reciprocal, tilted","Cycle, tilted",0.5748,0.0108528
+chi2,Conventional,"Conventional, tilted",0.2969,0.00825109
+signs,Reciprocal pairs,Cycle,0.0629,0.0106129
+signs,Conventional,"Fresh, three folds",-0.2914,0.0102337
+signs,"Reciprocal, tilted","Cycle, tilted",0.062925,0.0106286
+signs,Conventional,"Conventional, tilted",0.00235,0.00339179
+normal,Reciprocal pairs,Cycle,0.0677,0.0104288
+normal,Conventional,"Fresh, three folds",-0.31335,0.00900515
+normal,"Reciprocal, tilted","Cycle, tilted",0.0718,0.0103945
+normal,Conventional,"Conventional, tilted",0.0014,0.00241572

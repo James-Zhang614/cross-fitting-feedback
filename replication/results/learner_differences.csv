@@ -1,0 +1,871 @@
+dgp,law,n,p,learner,tag,first,second,reps,difference,difference_se
+multi,chi2,100,5,enet,,enet conv L,enet oneway L,4000,0.55,0.344491
+multi,chi2,100,5,enet,,enet conv L,enet fresh L,4000,1.475,0.36923
+multi,chi2,100,5,enet,,enet conv L,enet conv L corrected_folds,4000,1.15,0.16858
+multi,chi2,100,5,enet,,enet fresh L,true,4000,0.8,0.372277
+multi,chi2,100,5,enet,,enet oneway L,true,4000,1.725,0.410647
+multi,chi2,100,5,enet,,enet conv L,enet conv D,4000,0.15,0.193635
+multi,chi2,100,5,enet,,enet conv L,true,4000,2.275,0.391256
+multi,chi2,100,5,enet,,enet conv D,true,4000,2.125,0.391467
+multi,chi2,100,5,krr,,krr conv L,krr oneway L,4000,0.625,0.311091
+multi,chi2,100,5,krr,,krr conv L,krr fresh L,4000,0.45,0.362215
+multi,chi2,100,5,krr,,krr conv L,krr conv L corrected_folds,4000,0.775,0.138654
+multi,chi2,100,5,krr,,krr fresh L,true,4000,1.35,0.394708
+multi,chi2,100,5,krr,,krr oneway L,true,4000,1.175,0.397215
+multi,chi2,100,5,krr,,krr conv L,krr conv D,4000,0.025,0.156124
+multi,chi2,100,5,krr,,krr conv L,true,4000,1.8,0.39267
+multi,chi2,100,5,krr,,krr conv D,true,4000,1.775,0.393494
+multi,chi2,100,5,lasso,,lasso conv L,lasso oneway L,4000,0.675,0.352507
+multi,chi2,100,5,lasso,,lasso conv L,lasso fresh L,4000,1.5,0.373413
+multi,chi2,100,5,lasso,,lasso conv L,lasso conv L corrected_folds,4000,1.35,0.182467
+multi,chi2,100,5,lasso,,lasso fresh L,true,4000,0.75,0.36893
+multi,chi2,100,5,lasso,,lasso oneway L,true,4000,1.575,0.407744
+multi,chi2,100,5,lasso,,lasso conv L,lasso conv D,4000,-0.025,0.182002
+multi,chi2,100,5,lasso,,lasso conv L,true,4000,2.25,0.385661
+multi,chi2,100,5,lasso,,lasso conv D,true,4000,2.275,0.389655
+multi,chi2,100,5,nn,,nn conv S,nn oneway S,4000,0.75,0.415162
+multi,chi2,100,5,nn,,nn conv S,nn fresh S,4000,1.1,0.419461
+multi,chi2,100,5,nn,,nn conv S,nn conv S corrected_folds,4000,2.3,0.237018
+multi,chi2,100,5,nn,,nn fresh S,true,4000,0.5,0.370726
+multi,chi2,100,5,nn,,nn oneway S,true,4000,0.85,0.393471
+multi,chi2,100,5,nn,,nn conv S,nn conv T,4000,0.275,0.303078
+multi,chi2,100,5,nn,,nn conv S,true,4000,1.6,0.378299
+multi,chi2,100,5,nn,,nn conv T,true,4000,1.325,0.362541
+multi,chi2,100,5,rf,,rf conv S,rf oneway S,4000,0.175,0.270402
+multi,chi2,100,5,rf,,rf conv S,rf fresh S,4000,0.05,0.314244
+multi,chi2,100,5,rf,,rf conv S,rf conv S corrected_folds,4000,0.6,0.122107
+multi,chi2,100,5,rf,,rf fresh S,true,4000,1.575,0.396869
+multi,chi2,100,5,rf,,rf oneway S,true,4000,1.45,0.40401
+multi,chi2,100,5,rf,,rf conv S,rf conv T,4000,0.175,0.216489
+multi,chi2,100,5,rf,,rf conv S,true,4000,1.625,0.403069
+multi,chi2,100,5,rf,,rf conv T,true,4000,1.45,0.397774
+multi,chi2,100,5,sb,,sb conv S,sb oneway S,4000,0.275,0.389687
+multi,chi2,100,5,sb,,sb conv S,sb fresh S,4000,0.2,0.413812
+multi,chi2,100,5,sb,,sb conv S,sb conv S corrected_folds,4000,1.55,0.195319
+multi,chi2,100,5,sb,,sb fresh S,true,4000,1.25,0.390012
+multi,chi2,100,5,sb,,sb oneway S,true,4000,1.175,0.394056
+multi,chi2,100,5,sb,,sb conv S,sb conv T,4000,-0.525,0.277139
+multi,chi2,100,5,sb,,sb conv S,true,4000,1.45,0.383372
+multi,chi2,100,5,sb,,sb conv T,true,4000,1.975,0.390064
+multi,chi2,100,5,tree,,tree conv S,tree oneway S,4000,-0.025,0.389711
+multi,chi2,100,5,tree,,tree conv S,tree fresh S,4000,0.2,0.41078
+multi,chi2,100,5,tree,,tree conv S,tree conv S corrected_folds,4000,1.95,0.218631
+multi,chi2,100,5,tree,,tree fresh S,true,4000,1.1,0.391724
+multi,chi2,100,5,tree,,tree oneway S,true,4000,1.325,0.406431
+multi,chi2,100,5,tree,,tree conv S,tree conv T,4000,-0.375,0.345456
+multi,chi2,100,5,tree,,tree conv S,true,4000,1.3,0.385133
+multi,chi2,100,5,tree,,tree conv T,true,4000,1.675,0.393603
+multi,chi2,100,5,xgb,,xgb conv S,xgb oneway S,4000,0.275,0.369941
+multi,chi2,100,5,xgb,,xgb conv S,xgb fresh S,4000,0.425,0.396017
+multi,chi2,100,5,xgb,,xgb conv S,xgb conv S corrected_folds,4000,1.625,0.199912
+multi,chi2,100,5,xgb,,xgb fresh S,true,4000,0.875,0.378066
+multi,chi2,100,5,xgb,,xgb oneway S,true,4000,1.025,0.400453
+multi,chi2,100,5,xgb,,xgb conv S,xgb conv T,4000,-0.175,0.265739
+multi,chi2,100,5,xgb,,xgb conv S,true,4000,1.3,0.383507
+multi,chi2,100,5,xgb,,xgb conv T,true,4000,1.475,0.382532
+multi,chi2,1600,5,nn,,nn conv S,nn oneway S,6000,0.183333,0.2351
+multi,chi2,1600,5,nn,,nn conv S,nn fresh S,6000,-0.533333,0.261316
+multi,chi2,1600,5,nn,,nn conv S,nn conv S corrected_folds,6000,0.433333,0.0847993
+multi,chi2,1600,5,nn,,nn fresh S,true,6000,0.516667,0.261852
+multi,chi2,1600,5,nn,,nn oneway S,true,6000,-0.2,0.288664
+multi,chi2,1600,5,nn,,nn conv S,nn conv T,6000,-0.483333,0.208739
+multi,chi2,1600,5,nn,,nn conv S,true,6000,-0.0166667,0.281366
+multi,chi2,1600,5,nn,,nn conv T,true,6000,0.466667,0.263454
+multi,chi2,1600,5,rf,,rf conv S,rf oneway S,6000,0.333333,0.202713
+multi,chi2,1600,5,rf,,rf conv S,rf fresh S,6000,0.25,0.252192
+multi,chi2,1600,5,rf,,rf conv S,rf conv S corrected_folds,6000,0.516667,0.092556
+multi,chi2,1600,5,rf,,rf fresh S,true,6000,0.133333,0.301841
+multi,chi2,1600,5,rf,,rf oneway S,true,6000,0.05,0.317542
+multi,chi2,1600,5,rf,,rf conv S,rf conv T,6000,-0.0166667,0.204803
+multi,chi2,1600,5,rf,,rf conv S,true,6000,0.383333,0.317504
+multi,chi2,1600,5,rf,,rf conv T,true,6000,0.4,0.306369
+multi,chi2,1600,5,sb,,sb conv S,sb oneway S,6000,0.1,0.219845
+multi,chi2,1600,5,sb,,sb conv S,sb fresh S,6000,-0.0333333,0.263523
+multi,chi2,1600,5,sb,,sb conv S,sb conv S corrected_folds,6000,0.433333,0.0847993
+multi,chi2,1600,5,sb,,sb fresh S,true,6000,0.3,0.291522
+multi,chi2,1600,5,sb,,sb oneway S,true,6000,0.166667,0.298135
+multi,chi2,1600,5,sb,,sb conv S,sb conv T,6000,-0.166667,0.208155
+multi,chi2,1600,5,sb,,sb conv S,true,6000,0.266667,0.287691
+multi,chi2,1600,5,sb,,sb conv T,true,6000,0.433333,0.283768
+multi,chi2,1600,5,tree,many,tree conv S,tree oneway S,120000,0.1325,0.0617499
+multi,chi2,1600,5,tree,many,tree conv S,tree ring S,60000,-0.221667,0.0896708
+multi,chi2,1600,5,tree,many,tree ring S,tree oneway S,60000,0.361667,0.092889
+multi,chi2,1600,5,tree,many,tree conv S,tree fresh S,120000,0.0725,0.0647481
+multi,chi2,1600,5,tree,many,tree conv S,tree conv S corrected_folds,120000,0.968333,0.0282689
+multi,chi2,1600,5,tree,many,tree fresh S,true,120000,0.0458333,0.0681246
+multi,chi2,1600,5,tree,many,tree oneway S,true,120000,-0.0141667,0.0704302
+multi,chi2,1600,5,tree,many,tree conv S,tree conv T,120000,0.035,0.0595585
+multi,chi2,1600,5,tree,many,tree conv S,true,120000,0.118333,0.0691708
+multi,chi2,1600,5,tree,many,tree conv T,true,120000,0.0833333,0.0663425
+multi,chi2,1600,5,xgb,,xgb conv S,xgb oneway S,6000,0.0333333,0.239211
+multi,chi2,1600,5,xgb,,xgb conv S,xgb fresh S,6000,0.45,0.281306
+multi,chi2,1600,5,xgb,,xgb conv S,xgb conv S corrected_folds,6000,0.5,0.0910586
+multi,chi2,1600,5,xgb,,xgb fresh S,true,6000,-0.25,0.270269
+multi,chi2,1600,5,xgb,,xgb oneway S,true,6000,0.166667,0.303673
+multi,chi2,1600,5,xgb,,xgb conv S,xgb conv T,6000,-0.166667,0.236868
+multi,chi2,1600,5,xgb,,xgb conv S,true,6000,0.2,0.288664
+multi,chi2,1600,5,xgb,,xgb conv T,true,6000,0.366667,0.27382
+multi,chi2,200,5,enet,,enet conv L,enet oneway L,4000,0.25,0.310217
+multi,chi2,200,5,enet,,enet conv L,enet fresh L,4000,0.375,0.350842
+multi,chi2,200,5,enet,,enet conv L,enet conv L corrected_folds,4000,0.625,0.124609
+multi,chi2,200,5,enet,,enet fresh L,true,4000,0.425,0.369905
+multi,chi2,200,5,enet,,enet oneway L,true,4000,0.55,0.396767
+multi,chi2,200,5,enet,,enet conv L,enet conv D,4000,-0.3,0.158043
+multi,chi2,200,5,enet,,enet conv L,true,4000,0.8,0.3655
+multi,chi2,200,5,enet,,enet conv D,true,4000,1.1,0.37543
+multi,chi2,200,5,krr,,krr conv L,krr oneway L,4000,0,0.278388
+multi,chi2,200,5,krr,,krr conv L,krr fresh L,4000,-0.4,0.335351
+multi,chi2,200,5,krr,,krr conv L,krr conv L corrected_folds,4000,0.675,0.129465
+multi,chi2,200,5,krr,,krr fresh L,true,4000,0.9,0.399747
+multi,chi2,200,5,krr,,krr oneway L,true,4000,0.5,0.409191
+multi,chi2,200,5,krr,,krr conv L,krr conv D,4000,0.075,0.160074
+multi,chi2,200,5,krr,,krr conv L,true,4000,0.5,0.379061
+multi,chi2,200,5,krr,,krr conv D,true,4000,0.425,0.378259
+multi,chi2,200,5,lasso,,lasso conv L,lasso oneway L,4000,0.475,0.307113
+multi,chi2,200,5,lasso,,lasso conv L,lasso fresh L,4000,0.55,0.353446
+multi,chi2,200,5,lasso,,lasso conv L,lasso conv L corrected_folds,4000,0.75,0.136416
+multi,chi2,200,5,lasso,,lasso fresh L,true,4000,0.475,0.363068
+multi,chi2,200,5,lasso,,lasso oneway L,true,4000,0.55,0.393604
+multi,chi2,200,5,lasso,,lasso conv L,lasso conv D,4000,-0.15,0.149981
+multi,chi2,200,5,lasso,,lasso conv L,true,4000,1.025,0.362784
+multi,chi2,200,5,lasso,,lasso conv D,true,4000,1.175,0.36439
+multi,chi2,200,5,nn,,nn conv S,nn oneway S,4000,0.25,0.388889
+multi,chi2,200,5,nn,,nn conv S,nn fresh S,4000,0.425,0.411497
+multi,chi2,200,5,nn,,nn conv S,nn conv S corrected_folds,4000,1.475,0.190607
+multi,chi2,200,5,nn,,nn fresh S,true,4000,0.45,0.372424
+multi,chi2,200,5,nn,,nn oneway S,true,4000,0.625,0.403766
+multi,chi2,200,5,nn,,nn conv S,nn conv T,4000,0.15,0.295794
+multi,chi2,200,5,nn,,nn conv S,true,4000,0.875,0.376409
+multi,chi2,200,5,nn,,nn conv T,true,4000,0.725,0.364683
+multi,chi2,200,5,rf,,rf conv S,rf oneway S,4000,0.325,0.260957
+multi,chi2,200,5,rf,,rf conv S,rf fresh S,4000,-0.075,0.317212
+multi,chi2,200,5,rf,,rf conv S,rf conv S corrected_folds,4000,0.45,0.105827
+multi,chi2,200,5,rf,,rf fresh S,true,4000,0.575,0.392801
+multi,chi2,200,5,rf,,rf oneway S,true,4000,0.175,0.399208
+multi,chi2,200,5,rf,,rf conv S,rf conv T,4000,0.2,0.234499
+multi,chi2,200,5,rf,,rf conv S,true,4000,0.5,0.393621
+multi,chi2,200,5,rf,,rf conv T,true,4000,0.3,0.387269
+multi,chi2,200,5,sb,,sb conv S,sb oneway S,4000,0.675,0.376512
+multi,chi2,200,5,sb,,sb conv S,sb fresh S,4000,1.325,0.407966
+multi,chi2,200,5,sb,,sb conv S,sb conv S corrected_folds,4000,1.5,0.192191
+multi,chi2,200,5,sb,,sb fresh S,true,4000,0,0.362284
+multi,chi2,200,5,sb,,sb oneway S,true,4000,0.65,0.395151
+multi,chi2,200,5,sb,,sb conv S,sb conv T,4000,0.15,0.276124
+multi,chi2,200,5,sb,,sb conv S,true,4000,1.325,0.387539
+multi,chi2,200,5,sb,,sb conv T,true,4000,1.175,0.386044
+multi,chi2,200,5,tree,,tree conv S,tree oneway S,4000,0.4,0.39365
+multi,chi2,200,5,tree,,tree conv S,tree fresh S,4000,-0.075,0.408502
+multi,chi2,200,5,tree,,tree conv S,tree conv S corrected_folds,4000,1.5,0.192191
+multi,chi2,200,5,tree,,tree fresh S,true,4000,0.475,0.396003
+multi,chi2,200,5,tree,,tree oneway S,true,4000,0,0.396863
+multi,chi2,200,5,tree,,tree conv S,tree conv T,4000,-0.125,0.352663
+multi,chi2,200,5,tree,,tree conv S,true,4000,0.4,0.387247
+multi,chi2,200,5,tree,,tree conv T,true,4000,0.525,0.386401
+multi,chi2,200,5,xgb,,xgb conv S,xgb oneway S,4000,0.525,0.361325
+multi,chi2,200,5,xgb,,xgb conv S,xgb fresh S,4000,-0.15,0.399993
+multi,chi2,200,5,xgb,,xgb conv S,xgb conv S corrected_folds,4000,1.45,0.189009
+multi,chi2,200,5,xgb,,xgb fresh S,true,4000,0.925,0.391038
+multi,chi2,200,5,xgb,,xgb oneway S,true,4000,0.25,0.398415
+multi,chi2,200,5,xgb,,xgb conv S,xgb conv T,4000,0,0.295804
+multi,chi2,200,5,xgb,,xgb conv S,true,4000,0.775,0.39112
+multi,chi2,200,5,xgb,,xgb conv T,true,4000,0.775,0.39112
+multi,chi2,400,100,enet,,enet conv L,enet oneway L,1000,0,0.52915
+multi,chi2,400,100,enet,,enet conv L,enet fresh L,1000,1.3,0.517986
+multi,chi2,400,100,enet,,enet conv L,enet conv L corrected_folds,1000,0.5,0.223047
+multi,chi2,400,100,enet,,enet fresh L,true,1000,-1.3,0.66956
+multi,chi2,400,100,enet,,enet oneway L,true,1000,0,0.748331
+multi,chi2,400,100,enet,,enet conv L,enet conv D,1000,-0.2,0.244867
+multi,chi2,400,100,enet,,enet conv L,true,1000,0,0.663325
+multi,chi2,400,100,enet,,enet conv D,true,1000,0.2,0.663295
+multi,chi2,400,100,krr,,krr conv L,krr oneway L,1000,-0.6,0.468658
+multi,chi2,400,100,krr,,krr conv L,krr fresh L,1000,0,0.547723
+multi,chi2,400,100,krr,,krr conv L,krr conv L corrected_folds,1000,0.1,0.09995
+multi,chi2,400,100,krr,,krr fresh L,true,1000,0.1,0.754977
+multi,chi2,400,100,krr,,krr oneway L,true,1000,0.7,0.830367
+multi,chi2,400,100,krr,,krr conv L,krr conv D,1000,-0.1,0.173176
+multi,chi2,400,100,krr,,krr conv L,true,1000,0.1,0.781019
+multi,chi2,400,100,krr,,krr conv D,true,1000,0.2,0.787375
+multi,chi2,400,100,lasso,,lasso conv L,lasso oneway L,1000,0.6,0.52881
+multi,chi2,400,100,lasso,,lasso conv L,lasso fresh L,1000,1.6,0.563418
+multi,chi2,400,100,lasso,,lasso conv L,lasso conv L corrected_folds,1000,0.3,0.172945
+multi,chi2,400,100,lasso,,lasso fresh L,true,1000,-1.4,0.661846
+multi,chi2,400,100,lasso,,lasso oneway L,true,1000,-0.4,0.734738
+multi,chi2,400,100,lasso,,lasso conv L,lasso conv D,1000,0.1,0.299983
+multi,chi2,400,100,lasso,,lasso conv L,true,1000,0.2,0.663295
+multi,chi2,400,100,lasso,,lasso conv D,true,1000,0.1,0.640305
+multi,chi2,400,100,nn,,nn conv S,nn oneway S,1000,0.9,0.865558
+multi,chi2,400,100,nn,,nn conv S,nn fresh S,1000,0.9,0.921515
+multi,chi2,400,100,nn,,nn conv S,nn conv S corrected_folds,1000,2.8,0.52169
+multi,chi2,400,100,nn,,nn fresh S,true,1000,0.4,0.90545
+multi,chi2,400,100,nn,,nn oneway S,true,1000,0.4,0.7999
+multi,chi2,400,100,nn,,nn conv S,nn conv T,1000,0.4,0.720999
+multi,chi2,400,100,nn,,nn conv S,true,1000,1.3,0.853411
+multi,chi2,400,100,nn,,nn conv T,true,1000,0.9,0.830175
+multi,chi2,400,100,rf,,rf conv S,rf oneway S,1000,0.6,0.52881
+multi,chi2,400,100,rf,,rf conv S,rf fresh S,1000,0.8,0.677761
+multi,chi2,400,100,rf,,rf conv S,rf conv S corrected_folds,1000,0.2,0.14128
+multi,chi2,400,100,rf,,rf fresh S,true,1000,-0.5,0.741451
+multi,chi2,400,100,rf,,rf oneway S,true,1000,-0.3,0.768056
+multi,chi2,400,100,rf,,rf conv S,rf conv T,1000,0.7,0.538061
+multi,chi2,400,100,rf,,rf conv S,true,1000,0.3,0.780967
+multi,chi2,400,100,rf,,rf conv T,true,1000,-0.4,0.720999
+multi,chi2,400,100,sb,,sb conv S,sb oneway S,1000,-0.1,0.538507
+multi,chi2,400,100,sb,,sb conv S,sb fresh S,1000,0.1,0.670813
+multi,chi2,400,100,sb,,sb conv S,sb conv S corrected_folds,1000,0.5,0.223047
+multi,chi2,400,100,sb,,sb fresh S,true,1000,-0.8,0.677761
+multi,chi2,400,100,sb,,sb oneway S,true,1000,-0.6,0.69256
+multi,chi2,400,100,sb,,sb conv S,sb conv T,1000,0.1,0.435878
+multi,chi2,400,100,sb,,sb conv S,true,1000,-0.7,0.685208
+multi,chi2,400,100,sb,,sb conv T,true,1000,-0.8,0.677761
+multi,chi2,400,100,tree,,tree conv S,tree oneway S,1000,0.4,0.748225
+multi,chi2,400,100,tree,,tree conv S,tree fresh S,1000,0.3,0.741559
+multi,chi2,400,100,tree,,tree conv S,tree conv S corrected_folds,1000,1.4,0.371537
+multi,chi2,400,100,tree,,tree fresh S,true,1000,-0.1,0.754977
+multi,chi2,400,100,tree,,tree oneway S,true,1000,-0.2,0.824597
+multi,chi2,400,100,tree,,tree conv S,tree conv T,1000,0.3,0.727949
+multi,chi2,400,100,tree,,tree conv S,true,1000,0.2,0.748305
+multi,chi2,400,100,tree,,tree conv T,true,1000,-0.1,0.714136
+multi,chi2,400,100,xgb,,xgb conv S,xgb oneway S,1000,-0.3,0.655675
+multi,chi2,400,100,xgb,,xgb conv S,xgb fresh S,1000,-0.2,0.707078
+multi,chi2,400,100,xgb,,xgb conv S,xgb conv S corrected_folds,1000,1.2,0.344325
+multi,chi2,400,100,xgb,,xgb fresh S,true,1000,-0.6,0.720861
+multi,chi2,400,100,xgb,,xgb oneway S,true,1000,-0.5,0.767952
+multi,chi2,400,100,xgb,,xgb conv S,xgb conv T,1000,0.6,0.547394
+multi,chi2,400,100,xgb,,xgb conv S,true,1000,-0.8,0.706654
+multi,chi2,400,100,xgb,,xgb conv T,true,1000,-1.4,0.71975
+multi,chi2,400,5,enet,,enet conv L,enet oneway L,6000,0.5,0.224753
+multi,chi2,400,5,enet,,enet conv L,enet ring L,6000,0,0.24037
+multi,chi2,400,5,enet,,enet ring L,enet oneway L,6000,0.5,0.258118
+multi,chi2,400,5,enet,,enet conv L,enet fresh L,6000,0.466667,0.251589
+multi,chi2,400,5,enet,,enet conv L,enet conv L corrected_folds,6000,0.55,0.0954791
+multi,chi2,400,5,enet,,enet fresh L,true,6000,0.0166667,0.274368
+multi,chi2,400,5,enet,,enet oneway L,true,6000,-0.0166667,0.296741
+multi,chi2,400,5,enet,,enet conv L,enet conv D,6000,-0.15,0.119008
+multi,chi2,400,5,enet,,enet conv L,true,6000,0.483333,0.285219
+multi,chi2,400,5,enet,,enet conv D,true,6000,0.633333,0.285657
+multi,chi2,400,5,enet,corr,enet conv L,enet conv L corrected_folds,1000,0.6,0.244213
+multi,chi2,400,5,enet,corr,enet conv L,enet conv L corrected_blocks,1000,0.4,0.1996
+multi,chi2,400,5,enet,corr,enet conv L,enet conv D,1000,0.1,0.331647
+multi,chi2,400,5,enet,corr,enet conv L,true,1000,0.2,0.748305
+multi,chi2,400,5,enet,corr,enet conv D,true,1000,0.1,0.714136
+multi,chi2,400,5,krr,,krr conv L,krr oneway L,6000,0.05,0.212785
+multi,chi2,400,5,krr,,krr conv L,krr ring L,6000,0.216667,0.215363
+multi,chi2,400,5,krr,,krr ring L,krr oneway L,6000,-0.166667,0.23093
+multi,chi2,400,5,krr,,krr conv L,krr fresh L,6000,0.2,0.244935
+multi,chi2,400,5,krr,,krr conv L,krr conv L corrected_folds,6000,0.416667,0.0831595
+multi,chi2,400,5,krr,,krr fresh L,true,6000,0.3,0.307294
+multi,chi2,400,5,krr,,krr oneway L,true,6000,0.45,0.329511
+multi,chi2,400,5,krr,,krr conv L,krr conv D,6000,0.1,0.117844
+multi,chi2,400,5,krr,,krr conv L,true,6000,0.5,0.316162
+multi,chi2,400,5,krr,,krr conv D,true,6000,0.4,0.313539
+multi,chi2,400,5,krr,corr,krr conv L,krr conv L corrected_folds,300,1.66667,0.739119
+multi,chi2,400,5,krr,corr,krr conv L,krr conv L corrected_blocks,300,1.33333,0.662207
+multi,chi2,400,5,krr,corr,krr conv L,krr conv L corrected_single,300,0,0
+multi,chi2,400,5,krr,corr,krr conv L,krr conv D,300,0.666667,0.815589
+multi,chi2,400,5,krr,corr,krr conv L,true,300,2,1.5592
+multi,chi2,400,5,krr,corr,krr conv D,true,300,1.33333,1.56158
+multi,chi2,400,5,lasso,,lasso conv L,lasso oneway L,6000,0.516667,0.225364
+multi,chi2,400,5,lasso,,lasso conv L,lasso ring L,6000,-0.133333,0.238041
+multi,chi2,400,5,lasso,,lasso ring L,lasso oneway L,6000,0.65,0.26074
+multi,chi2,400,5,lasso,,lasso conv L,lasso fresh L,6000,0.516667,0.247678
+multi,chi2,400,5,lasso,,lasso conv L,lasso conv L corrected_folds,6000,0.483333,0.0895356
+multi,chi2,400,5,lasso,,lasso fresh L,true,6000,-0.0666667,0.268741
+multi,chi2,400,5,lasso,,lasso oneway L,true,6000,-0.0666667,0.292498
+multi,chi2,400,5,lasso,,lasso conv L,lasso conv D,6000,-0.1,0.124715
+multi,chi2,400,5,lasso,,lasso conv L,true,6000,0.45,0.280317
+multi,chi2,400,5,lasso,,lasso conv D,true,6000,0.55,0.281276
+multi,chi2,400,5,lasso,corr,lasso conv L,lasso conv L corrected_folds,1000,0.7,0.263647
+multi,chi2,400,5,lasso,corr,lasso conv L,lasso conv L corrected_blocks,1000,0.1,0.09995
+multi,chi2,400,5,lasso,corr,lasso conv L,lasso conv D,1000,0.2,0.316165
+multi,chi2,400,5,lasso,corr,lasso conv L,true,1000,0,0.72111
+multi,chi2,400,5,lasso,corr,lasso conv D,true,1000,-0.2,0.692791
+multi,chi2,400,5,nn,,nn conv S,nn oneway S,20000,0.23,0.152307
+multi,chi2,400,5,nn,,nn conv S,nn ring S,6000,-0.166667,0.292491
+multi,chi2,400,5,nn,,nn ring S,nn oneway S,6000,0.416667,0.318371
+multi,chi2,400,5,nn,,nn conv S,nn fresh S,20000,0.115,0.168743
+multi,chi2,400,5,nn,,nn conv S,nn conv S corrected_folds,20000,1.07,0.0727513
+multi,chi2,400,5,nn,,nn fresh S,true,20000,0.1,0.152642
+multi,chi2,400,5,nn,,nn oneway S,true,20000,-0.015,0.167705
+multi,chi2,400,5,nn,,nn conv S,nn conv T,20000,-0.21,0.128638
+multi,chi2,400,5,nn,,nn conv S,true,20000,0.215,0.158501
+multi,chi2,400,5,nn,,nn conv T,true,20000,0.425,0.149887
+multi,chi2,400,5,nn,corr,nn conv S,nn conv S corrected_folds,1000,1.5,0.384383
+multi,chi2,400,5,nn,corr,nn conv S,nn conv S corrected_blocks,1000,0.9,0.298647
+multi,chi2,400,5,nn,corr,nn conv S,nn conv T,1000,0.6,0.582786
+multi,chi2,400,5,nn,corr,nn conv S,true,1000,0.5,0.727839
+multi,chi2,400,5,nn,corr,nn conv T,true,1000,-0.1,0.728004
+multi,chi2,400,5,nn,insample,nn conv S,nn oneway S,3000,0.233333,0.387275
+multi,chi2,400,5,nn,insample,nn conv S,nn fresh S,3000,-0.2,0.439682
+multi,chi2,400,5,nn,insample,nn conv S,nn conv S corrected_folds,3000,1.03333,0.184631
+multi,chi2,400,5,nn,insample,nn fresh S,true,3000,0.333333,0.377075
+multi,chi2,400,5,nn,insample,nn oneway S,true,3000,-0.1,0.435886
+multi,chi2,400,5,nn,insample,nn conv S,nn conv T,3000,0,0.294392
+multi,chi2,400,5,nn,insample,nn conv S,true,3000,0.133333,0.416326
+multi,chi2,400,5,nn,insample,nn conv T,true,3000,0.133333,0.40551
+multi,chi2,400,5,nn,recip,nn conv S,nn conv S corrected_blocks,400,1.5,0.607762
+multi,chi2,400,5,nn,recip,nn conv S,true,400,0,1.1726
+multi,chi2,400,5,rf,,rf conv S,rf oneway S,20000,0,0.116404
+multi,chi2,400,5,rf,,rf conv S,rf ring S,6000,-0.116667,0.230333
+multi,chi2,400,5,rf,,rf ring S,rf oneway S,6000,0.05,0.227912
+multi,chi2,400,5,rf,,rf conv S,rf fresh S,20000,0.165,0.139189
+multi,chi2,400,5,rf,,rf conv S,rf conv S corrected_folds,20000,0.385,0.0437903
+multi,chi2,400,5,rf,,rf fresh S,true,20000,-0.115,0.166206
+multi,chi2,400,5,rf,,rf oneway S,true,20000,0.05,0.173637
+multi,chi2,400,5,rf,,rf conv S,rf conv T,20000,0.06,0.107702
+multi,chi2,400,5,rf,,rf conv S,true,20000,0.05,0.16941
+multi,chi2,400,5,rf,,rf conv T,true,20000,-0.01,0.165378
+multi,chi2,400,5,rf,corr,rf conv S,rf conv S corrected_folds,1000,0.5,0.223047
+multi,chi2,400,5,rf,corr,rf conv S,rf conv S corrected_blocks,1000,0.3,0.172945
+multi,chi2,400,5,rf,corr,rf conv S,rf conv S corrected_single,1000,0.4,0.1996
+multi,chi2,400,5,rf,corr,rf conv S,rf conv T,1000,0.2,0.447169
+multi,chi2,400,5,rf,corr,rf conv S,true,1000,0.1,0.768108
+multi,chi2,400,5,rf,corr,rf conv T,true,1000,-0.1,0.754977
+multi,chi2,400,5,rf,insample,rf conv S,rf oneway S,3000,0.0333333,0.288674
+multi,chi2,400,5,rf,insample,rf conv S,rf fresh S,3000,0.566667,0.375505
+multi,chi2,400,5,rf,insample,rf conv S,rf conv S corrected_folds,3000,0.633333,0.144836
+multi,chi2,400,5,rf,insample,rf fresh S,true,3000,-0.266667,0.437135
+multi,chi2,400,5,rf,insample,rf oneway S,true,3000,0.266667,0.449665
+multi,chi2,400,5,rf,insample,rf conv S,rf conv T,3000,0.0333333,0.256037
+multi,chi2,400,5,rf,insample,rf conv S,true,3000,0.3,0.465442
+multi,chi2,400,5,rf,insample,rf conv T,true,3000,0.266667,0.459442
+multi,chi2,400,5,rf,leaf2,rf conv S,rf oneway S,3000,-0.1,0.360551
+multi,chi2,400,5,rf,leaf2,rf conv S,rf fresh S,3000,0.5,0.412209
+multi,chi2,400,5,rf,leaf2,rf conv S,rf conv S corrected_folds,3000,0.733333,0.155773
+multi,chi2,400,5,rf,leaf2,rf fresh S,true,3000,-0.0666667,0.429468
+multi,chi2,400,5,rf,leaf2,rf oneway S,true,3000,0.533333,0.461778
+multi,chi2,400,5,rf,leaf2,rf conv S,rf conv T,3000,0.2,0.326578
+multi,chi2,400,5,rf,leaf2,rf conv S,true,3000,0.433333,0.455758
+multi,chi2,400,5,rf,leaf2,rf conv T,true,3000,0.233333,0.445949
+multi,chi2,400,5,rf,leaf20,rf conv S,rf oneway S,3000,-0.366667,0.26449
+multi,chi2,400,5,rf,leaf20,rf conv S,rf fresh S,3000,0.366667,0.341499
+multi,chi2,400,5,rf,leaf20,rf conv S,rf conv S corrected_folds,3000,0.4,0.115239
+multi,chi2,400,5,rf,leaf20,rf fresh S,true,3000,-0.166667,0.443461
+multi,chi2,400,5,rf,leaf20,rf oneway S,true,3000,0.566667,0.488653
+multi,chi2,400,5,rf,leaf20,rf conv S,rf conv T,3000,0.0333333,0.247206
+multi,chi2,400,5,rf,leaf20,rf conv S,true,3000,0.2,0.461866
+multi,chi2,400,5,rf,leaf20,rf conv T,true,3000,0.166667,0.460666
+multi,chi2,400,5,rf,leaf40,rf conv S,rf oneway S,3000,0.0666667,0.278884
+multi,chi2,400,5,rf,leaf40,rf conv S,rf fresh S,3000,-0.0666667,0.309118
+multi,chi2,400,5,rf,leaf40,rf conv S,rf conv S corrected_folds,3000,0.266667,0.0941551
+multi,chi2,400,5,rf,leaf40,rf fresh S,true,3000,0.466667,0.471328
+multi,chi2,400,5,rf,leaf40,rf oneway S,true,3000,0.333333,0.496618
+multi,chi2,400,5,rf,leaf40,rf conv S,rf conv T,3000,0.0333333,0.223606
+multi,chi2,400,5,rf,leaf40,rf conv S,true,3000,0.4,0.482991
+multi,chi2,400,5,rf,leaf40,rf conv T,true,3000,0.366667,0.467808
+multi,chi2,400,5,rf,leaf5,rf conv S,rf oneway S,3000,0.133333,0.362085
+multi,chi2,400,5,rf,leaf5,rf conv S,rf fresh S,3000,0.633333,0.409444
+multi,chi2,400,5,rf,leaf5,rf conv S,rf conv S corrected_folds,3000,0.8,0.162645
+multi,chi2,400,5,rf,leaf5,rf fresh S,true,3000,0,0.426875
+multi,chi2,400,5,rf,leaf5,rf oneway S,true,3000,0.5,0.458167
+multi,chi2,400,5,rf,leaf5,rf conv S,rf conv T,3000,0.333333,0.336595
+multi,chi2,400,5,rf,leaf5,rf conv S,true,3000,0.633333,0.462937
+multi,chi2,400,5,rf,leaf5,rf conv T,true,3000,0.3,0.458225
+multi,chi2,400,5,rf,recipleaf10,rf conv S,rf conv S corrected_blocks,400,0.5,0.352668
+multi,chi2,400,5,rf,recipleaf10,rf conv S,true,400,0.5,1.27451
+multi,chi2,400,5,rf,recipleaf2,rf conv S,rf conv S corrected_blocks,400,0.25,0.249687
+multi,chi2,400,5,rf,recipleaf2,rf conv S,true,400,0.5,1.27451
+multi,chi2,400,5,rf,recipleaf40,rf conv S,rf conv S corrected_blocks,400,0,0
+multi,chi2,400,5,rf,recipleaf40,rf conv S,true,400,0.5,1.27451
+multi,chi2,400,5,sb,,sb conv S,sb oneway S,20000,0.325,0.146866
+multi,chi2,400,5,sb,,sb conv S,sb ring S,6000,0.0666667,0.288674
+multi,chi2,400,5,sb,,sb ring S,sb oneway S,6000,0.266667,0.298123
+multi,chi2,400,5,sb,,sb conv S,sb fresh S,20000,0.475,0.166924
+multi,chi2,400,5,sb,,sb conv S,sb conv S corrected_folds,20000,0.98,0.0696562
+multi,chi2,400,5,sb,,sb fresh S,true,20000,0.07,0.157797
+multi,chi2,400,5,sb,,sb oneway S,true,20000,0.22,0.166125
+multi,chi2,400,5,sb,,sb conv S,sb conv T,20000,-0.065,0.122779
+multi,chi2,400,5,sb,,sb conv S,true,20000,0.545,0.163891
+multi,chi2,400,5,sb,,sb conv T,true,20000,0.61,0.162115
+multi,chi2,400,5,sb,corr,sb conv S,sb conv S corrected_folds,1000,1,0.314643
+multi,chi2,400,5,sb,corr,sb conv S,sb conv S corrected_blocks,1000,0.5,0.223047
+multi,chi2,400,5,sb,corr,sb conv S,sb conv T,1000,-0.5,0.49975
+multi,chi2,400,5,sb,corr,sb conv S,true,1000,0.5,0.754818
+multi,chi2,400,5,sb,corr,sb conv T,true,1000,1,0.799375
+multi,chi2,400,5,sb,recip,sb conv S,sb conv S corrected_blocks,400,1,0.497494
+multi,chi2,400,5,sb,recip,sb conv S,true,400,0.75,1.14503
+multi,chi2,400,5,tree,,tree conv S,tree oneway S,6000,-0.366667,0.312659
+multi,chi2,400,5,tree,,tree conv S,tree ring S,6000,-0.35,0.318384
+multi,chi2,400,5,tree,,tree ring S,tree oneway S,6000,-0.0166667,0.33375
+multi,chi2,400,5,tree,,tree conv S,tree fresh S,6000,0.233333,0.313567
+multi,chi2,400,5,tree,,tree conv S,tree conv S corrected_folds,6000,1.58333,0.161155
+multi,chi2,400,5,tree,,tree fresh S,true,6000,-0.0333333,0.316227
+multi,chi2,400,5,tree,,tree oneway S,true,6000,0.566667,0.336571
+multi,chi2,400,5,tree,,tree conv S,tree conv T,6000,0.0666667,0.275881
+multi,chi2,400,5,tree,,tree conv S,true,6000,0.2,0.316217
+multi,chi2,400,5,tree,,tree conv T,true,6000,0.133333,0.310013
+multi,chi2,400,5,tree,corr,tree conv S,tree conv S corrected_folds,1000,1.4,0.371537
+multi,chi2,400,5,tree,corr,tree conv S,tree conv S corrected_blocks,1000,1.2,0.344325
+multi,chi2,400,5,tree,corr,tree conv S,tree conv T,1000,0.1,0.640305
+multi,chi2,400,5,tree,corr,tree conv S,true,1000,0.3,0.780967
+multi,chi2,400,5,tree,corr,tree conv T,true,1000,0.2,0.787375
+multi,chi2,400,5,tree,insample,tree conv S,tree oneway S,3000,-0.166667,0.440948
+multi,chi2,400,5,tree,insample,tree conv S,tree fresh S,3000,0.233333,0.450905
+multi,chi2,400,5,tree,insample,tree conv S,tree conv S corrected_folds,3000,1.43333,0.217009
+multi,chi2,400,5,tree,insample,tree fresh S,true,3000,-0.0333333,0.458257
+multi,chi2,400,5,tree,insample,tree oneway S,true,3000,0.366667,0.472534
+multi,chi2,400,5,tree,insample,tree conv S,tree conv T,3000,0.1,0.357456
+multi,chi2,400,5,tree,insample,tree conv S,true,3000,0.2,0.459454
+multi,chi2,400,5,tree,insample,tree conv T,true,3000,0.1,0.450921
+multi,chi2,400,5,tree,many,tree conv S,tree oneway S,400000,0.13925,0.0375718
+multi,chi2,400,5,tree,many,tree conv S,tree ring S,200000,-0.1855,0.0546267
+multi,chi2,400,5,tree,many,tree ring S,tree oneway S,200000,0.305,0.0563563
+multi,chi2,400,5,tree,many,tree conv S,tree fresh S,400000,0.126,0.0391227
+multi,chi2,400,5,tree,many,tree conv S,tree conv S corrected_folds,400000,1.4825,0.0191084
+multi,chi2,400,5,tree,many,tree fresh S,true,400000,0.14925,0.0388685
+multi,chi2,400,5,tree,many,tree oneway S,true,400000,0.136,0.0400025
+multi,chi2,400,5,tree,many,tree conv S,tree conv T,400000,0.04925,0.0351078
+multi,chi2,400,5,tree,many,tree conv S,true,400000,0.27525,0.0392093
+multi,chi2,400,5,tree,many,tree conv T,true,400000,0.226,0.0374883
+multi,chi2,400,5,tree,recip,tree conv S,tree conv S corrected_blocks,400,1.5,0.607762
+multi,chi2,400,5,tree,recip,tree conv S,true,400,0.5,1.17234
+multi,chi2,400,5,xgb,,xgb conv S,xgb oneway S,20000,0.415,0.151547
+multi,chi2,400,5,xgb,,xgb conv S,xgb ring S,6000,0.0166667,0.29392
+multi,chi2,400,5,xgb,,xgb ring S,xgb oneway S,6000,0.35,0.300429
+multi,chi2,400,5,xgb,,xgb conv S,xgb fresh S,20000,0.38,0.167758
+multi,chi2,400,5,xgb,,xgb conv S,xgb conv S corrected_folds,20000,0.95,0.0685921
+multi,chi2,400,5,xgb,,xgb fresh S,true,20000,-0.005,0.157877
+multi,chi2,400,5,xgb,,xgb oneway S,true,20000,-0.04,0.171172
+multi,chi2,400,5,xgb,,xgb conv S,xgb conv T,20000,0.025,0.125797
+multi,chi2,400,5,xgb,,xgb conv S,true,20000,0.375,0.164523
+multi,chi2,400,5,xgb,,xgb conv T,true,20000,0.35,0.160449
+multi,chi2,400,5,xgb,corr,xgb conv S,xgb conv S corrected_folds,1000,1,0.314643
+multi,chi2,400,5,xgb,corr,xgb conv S,xgb conv S corrected_blocks,1000,1.2,0.344325
+multi,chi2,400,5,xgb,corr,xgb conv S,xgb conv T,1000,0.5,0.591397
+multi,chi2,400,5,xgb,corr,xgb conv S,true,1000,0.6,0.761341
+multi,chi2,400,5,xgb,corr,xgb conv T,true,1000,0.1,0.728004
+multi,chi2,400,5,xgb,insample,xgb conv S,xgb oneway S,3000,0.4,0.388662
+multi,chi2,400,5,xgb,insample,xgb conv S,xgb fresh S,3000,0.4,0.434552
+multi,chi2,400,5,xgb,insample,xgb conv S,xgb conv S corrected_folds,3000,0.766667,0.159247
+multi,chi2,400,5,xgb,insample,xgb fresh S,true,3000,0,0.4
+multi,chi2,400,5,xgb,insample,xgb oneway S,true,3000,0,0.439697
+multi,chi2,400,5,xgb,insample,xgb conv S,xgb conv T,3000,0.133333,0.23569
+multi,chi2,400,5,xgb,insample,xgb conv S,true,3000,0.4,0.424201
+multi,chi2,400,5,xgb,insample,xgb conv T,true,3000,0.266667,0.421609
+multi,chi2,400,5,xgb,reciprounds15,xgb conv S,xgb conv S corrected_blocks,400,0.5,0.352668
+multi,chi2,400,5,xgb,reciprounds15,xgb conv S,true,400,1,1.27377
+multi,chi2,400,5,xgb,reciprounds240,xgb conv S,xgb conv S corrected_blocks,400,1.5,0.607762
+multi,chi2,400,5,xgb,reciprounds240,xgb conv S,true,400,1,1.27377
+multi,chi2,400,5,xgb,reciprounds60,xgb conv S,xgb conv S corrected_blocks,400,1,0.497494
+multi,chi2,400,5,xgb,reciprounds60,xgb conv S,true,400,1.5,1.27255
+multi,chi2,400,5,xgb,rounds120,xgb conv S,xgb oneway S,2000,0.95,0.526354
+multi,chi2,400,5,xgb,rounds120,xgb conv S,xgb fresh S,2000,1.1,0.556233
+multi,chi2,400,5,xgb,rounds120,xgb conv S,xgb conv S corrected_folds,2000,1.35,0.258048
+multi,chi2,400,5,xgb,rounds120,xgb fresh S,true,2000,-0.25,0.497462
+multi,chi2,400,5,xgb,rounds120,xgb oneway S,true,2000,-0.1,0.547718
+multi,chi2,400,5,xgb,rounds120,xgb conv S,xgb conv T,2000,0.35,0.421235
+multi,chi2,400,5,xgb,rounds120,xgb conv S,true,2000,0.85,0.554201
+multi,chi2,400,5,xgb,rounds120,xgb conv T,true,2000,0.5,0.552155
+multi,chi2,400,5,xgb,rounds15,xgb conv S,xgb oneway S,2000,0.85,0.402665
+multi,chi2,400,5,xgb,rounds15,xgb conv S,xgb fresh S,2000,0.1,0.489893
+multi,chi2,400,5,xgb,rounds15,xgb conv S,xgb conv S corrected_folds,2000,1,0.222486
+multi,chi2,400,5,xgb,rounds15,xgb fresh S,true,2000,0.5,0.529032
+multi,chi2,400,5,xgb,rounds15,xgb oneway S,true,2000,-0.25,0.540804
+multi,chi2,400,5,xgb,rounds15,xgb conv S,xgb conv T,2000,0.1,0.360548
+multi,chi2,400,5,xgb,rounds15,xgb conv S,true,2000,0.6,0.547558
+multi,chi2,400,5,xgb,rounds15,xgb conv T,true,2000,0.5,0.5384
+multi,chi2,400,5,xgb,rounds240,xgb conv S,xgb oneway S,2000,0.35,0.545379
+multi,chi2,400,5,xgb,rounds240,xgb conv S,xgb fresh S,2000,0.4,0.583027
+multi,chi2,400,5,xgb,rounds240,xgb conv S,xgb conv S corrected_folds,2000,1.4,0.262717
+multi,chi2,400,5,xgb,rounds240,xgb fresh S,true,2000,0.1,0.509897
+multi,chi2,400,5,xgb,rounds240,xgb oneway S,true,2000,0.15,0.572266
+multi,chi2,400,5,xgb,rounds240,xgb conv S,xgb conv T,2000,-0.1,0.441582
+multi,chi2,400,5,xgb,rounds240,xgb conv S,true,2000,0.5,0.574347
+multi,chi2,400,5,xgb,rounds240,xgb conv T,true,2000,0.6,0.582941
+multi,lognormal,400,5,enet,,enet conv L,enet oneway L,3000,0.1,0.344798
+multi,lognormal,400,5,enet,,enet conv L,enet fresh L,3000,0.733333,0.41878
+multi,lognormal,400,5,enet,,enet conv L,enet conv L corrected_folds,3000,0.6,0.140996
+multi,lognormal,400,5,enet,,enet fresh L,true,3000,1.3,0.406192
+multi,lognormal,400,5,enet,,enet oneway L,true,3000,1.93333,0.440806
+multi,lognormal,400,5,enet,,enet conv L,enet conv D,3000,0.2,0.182538
+multi,lognormal,400,5,enet,,enet conv L,true,3000,2.03333,0.429159
+multi,lognormal,400,5,enet,,enet conv D,true,3000,1.83333,0.429459
+multi,lognormal,400,5,krr,,krr conv L,krr oneway L,3000,0.833333,0.324537
+multi,lognormal,400,5,krr,,krr conv L,krr fresh L,3000,1.46667,0.410088
+multi,lognormal,400,5,krr,,krr conv L,krr conv L corrected_folds,3000,0.633333,0.144836
+multi,lognormal,400,5,krr,,krr fresh L,true,3000,0.8,0.424013
+multi,lognormal,400,5,krr,,krr oneway L,true,3000,1.43333,0.445201
+multi,lognormal,400,5,krr,,krr conv L,krr conv D,3000,0.166667,0.208144
+multi,lognormal,400,5,krr,,krr conv L,true,3000,2.26667,0.452719
+multi,lognormal,400,5,krr,,krr conv D,true,3000,2.1,0.456651
+multi,lognormal,400,5,lasso,,lasso conv L,lasso oneway L,3000,0.266667,0.349569
+multi,lognormal,400,5,lasso,,lasso conv L,lasso fresh L,3000,0.966667,0.422584
+multi,lognormal,400,5,lasso,,lasso conv L,lasso conv L corrected_folds,3000,0.733333,0.155773
+multi,lognormal,400,5,lasso,,lasso fresh L,true,3000,1.23333,0.397972
+multi,lognormal,400,5,lasso,,lasso oneway L,true,3000,1.93333,0.443319
+multi,lognormal,400,5,lasso,,lasso conv L,lasso conv D,3000,0.4,0.205351
+multi,lognormal,400,5,lasso,,lasso conv L,true,3000,2.2,0.430178
+multi,lognormal,400,5,lasso,,lasso conv D,true,3000,1.8,0.428211
+multi,lognormal,400,5,nn,,nn conv S,nn oneway S,3000,1.13333,0.413138
+multi,lognormal,400,5,nn,,nn conv S,nn fresh S,3000,1.43333,0.483487
+multi,lognormal,400,5,nn,,nn conv S,nn conv S corrected_folds,3000,1.8,0.242734
+multi,lognormal,400,5,nn,,nn fresh S,true,3000,0.466667,0.431965
+multi,lognormal,400,5,nn,,nn oneway S,true,3000,0.766667,0.448236
+multi,lognormal,400,5,nn,,nn conv S,nn conv T,3000,-0.3,0.390118
+multi,lognormal,400,5,nn,,nn conv S,true,3000,1.9,0.46418
+multi,lognormal,400,5,nn,,nn conv T,true,3000,2.2,0.424981
+multi,lognormal,400,5,rf,,rf conv S,rf oneway S,3000,0.966667,0.375233
+multi,lognormal,400,5,rf,,rf conv S,rf fresh S,3000,0.0333333,0.448454
+multi,lognormal,400,5,rf,,rf conv S,rf conv S corrected_folds,3000,1.16667,0.196049
+multi,lognormal,400,5,rf,,rf fresh S,true,3000,1.66667,0.484386
+multi,lognormal,400,5,rf,,rf oneway S,true,3000,0.733333,0.436957
+multi,lognormal,400,5,rf,,rf conv S,rf conv T,3000,0.4,0.368106
+multi,lognormal,400,5,rf,,rf conv S,true,3000,1.7,0.46204
+multi,lognormal,400,5,rf,,rf conv T,true,3000,1.3,0.427516
+multi,lognormal,400,5,sb,,sb conv S,sb oneway S,3000,0.433333,0.43836
+multi,lognormal,400,5,sb,,sb conv S,sb fresh S,3000,1.53333,0.498102
+multi,lognormal,400,5,sb,,sb conv S,sb conv S corrected_folds,3000,1.53333,0.224338
+multi,lognormal,400,5,sb,,sb fresh S,true,3000,0.6,0.43191
+multi,lognormal,400,5,sb,,sb oneway S,true,3000,1.7,0.457205
+multi,lognormal,400,5,sb,,sb conv S,sb conv T,3000,-0.3,0.406848
+multi,lognormal,400,5,sb,,sb conv S,true,3000,2.13333,0.467422
+multi,lognormal,400,5,sb,,sb conv T,true,3000,2.43333,0.456099
+multi,lognormal,400,5,tree,,tree conv S,tree oneway S,3000,0.666667,0.466508
+multi,lognormal,400,5,tree,,tree conv S,tree fresh S,3000,0.8,0.507508
+multi,lognormal,400,5,tree,,tree conv S,tree conv S corrected_folds,3000,1.96667,0.253508
+multi,lognormal,400,5,tree,,tree fresh S,true,3000,1.33333,0.489293
+multi,lognormal,400,5,tree,,tree oneway S,true,3000,1.46667,0.468277
+multi,lognormal,400,5,tree,,tree conv S,tree conv T,3000,0.533333,0.466565
+multi,lognormal,400,5,tree,,tree conv S,true,3000,2.13333,0.486067
+multi,lognormal,400,5,tree,,tree conv T,true,3000,1.6,0.448741
+multi,lognormal,400,5,xgb,,xgb conv S,xgb oneway S,3000,0.866667,0.426582
+multi,lognormal,400,5,xgb,,xgb conv S,xgb fresh S,3000,1.9,0.489804
+multi,lognormal,400,5,xgb,,xgb conv S,xgb conv S corrected_folds,3000,1.43333,0.217009
+multi,lognormal,400,5,xgb,,xgb fresh S,true,3000,0.4,0.41893
+multi,lognormal,400,5,xgb,,xgb oneway S,true,3000,1.43333,0.44769
+multi,lognormal,400,5,xgb,,xgb conv S,xgb conv T,3000,0.633333,0.389985
+multi,lognormal,400,5,xgb,,xgb conv S,true,3000,2.3,0.446484
+multi,lognormal,400,5,xgb,,xgb conv T,true,3000,1.66667,0.428391
+multi,signs,400,5,enet,,enet conv L,enet oneway L,3000,0,0.305505
+multi,signs,400,5,enet,,enet conv L,enet fresh L,3000,-0.566667,0.324728
+multi,signs,400,5,enet,,enet conv L,enet conv L corrected_folds,3000,0.233333,0.0880888
+multi,signs,400,5,enet,,enet fresh L,true,3000,0.566667,0.378453
+multi,signs,400,5,enet,,enet oneway L,true,3000,0,0.402768
+multi,signs,400,5,enet,,enet conv L,enet conv D,3000,-0.1,0.0577062
+multi,signs,400,5,enet,,enet conv L,true,3000,0,0.352767
+multi,signs,400,5,enet,,enet conv D,true,3000,0.1,0.354333
+multi,signs,400,5,krr,,krr conv L,krr oneway L,3000,-0.4,0.282748
+multi,signs,400,5,krr,,krr conv L,krr fresh L,3000,-0.466667,0.326487
+multi,signs,400,5,krr,,krr conv L,krr conv L corrected_folds,3000,0.166667,0.0744735
+multi,signs,400,5,krr,,krr fresh L,true,3000,0.766667,0.403903
+multi,signs,400,5,krr,,krr oneway L,true,3000,0.7,0.438245
+multi,signs,400,5,krr,,krr conv L,krr conv D,3000,-0.0666667,0.0471247
+multi,signs,400,5,krr,,krr conv L,true,3000,0.3,0.390118
+multi,signs,400,5,krr,,krr conv D,true,3000,0.366667,0.390099
+multi,signs,400,5,lasso,,lasso conv L,lasso oneway L,3000,-0.0666667,0.286742
+multi,signs,400,5,lasso,,lasso conv L,lasso fresh L,3000,-0.633333,0.314253
+multi,signs,400,5,lasso,,lasso conv L,lasso conv L corrected_folds,3000,0.2,0.081568
+multi,signs,400,5,lasso,,lasso fresh L,true,3000,0.633333,0.369504
+multi,signs,400,5,lasso,,lasso oneway L,true,3000,0.0666667,0.385859
+multi,signs,400,5,lasso,,lasso conv L,lasso conv D,3000,0.133333,0.0816134
+multi,signs,400,5,lasso,,lasso conv L,true,3000,0,0.352767
+multi,signs,400,5,lasso,,lasso conv D,true,3000,-0.133333,0.355894
+multi,signs,400,5,nn,,nn conv S,nn oneway S,3000,0.333333,0.355851
+multi,signs,400,5,nn,,nn conv S,nn fresh S,3000,-0.3,0.392956
+multi,signs,400,5,nn,,nn conv S,nn conv S corrected_folds,3000,0.866667,0.169229
+multi,signs,400,5,nn,,nn fresh S,true,3000,-0.0666667,0.368177
+multi,signs,400,5,nn,,nn oneway S,true,3000,-0.7,0.409407
+multi,signs,400,5,nn,,nn conv S,nn conv T,3000,0.0666667,0.18257
+multi,signs,400,5,nn,,nn conv S,true,3000,-0.366667,0.381459
+multi,signs,400,5,nn,,nn conv T,true,3000,-0.433333,0.372594
+multi,signs,400,5,rf,,rf conv S,rf oneway S,3000,0.1,0.296268
+multi,signs,400,5,rf,,rf conv S,rf fresh S,3000,0,0.349603
+multi,signs,400,5,rf,,rf conv S,rf conv S corrected_folds,3000,0.2,0.081568
+multi,signs,400,5,rf,,rf fresh S,true,3000,0.366667,0.433282
+multi,signs,400,5,rf,,rf oneway S,true,3000,0.266667,0.424236
+multi,signs,400,5,rf,,rf conv S,rf conv T,3000,0,0.194365
+multi,signs,400,5,rf,,rf conv S,true,3000,0.366667,0.40683
+multi,signs,400,5,rf,,rf conv T,true,3000,0.366667,0.412256
+multi,signs,400,5,sb,,sb conv S,sb oneway S,3000,-0.3,0.363582
+multi,signs,400,5,sb,,sb conv S,sb fresh S,3000,0.1,0.412307
+multi,signs,400,5,sb,,sb conv S,sb conv S corrected_folds,3000,0.533333,0.132977
+multi,signs,400,5,sb,,sb fresh S,true,3000,-0.366667,0.40683
+multi,signs,400,5,sb,,sb oneway S,true,3000,0.0333333,0.440958
+multi,signs,400,5,sb,,sb conv S,sb conv T,3000,-0.366667,0.166532
+multi,signs,400,5,sb,,sb conv S,true,3000,-0.266667,0.405488
+multi,signs,400,5,sb,,sb conv T,true,3000,0.1,0.404141
+multi,signs,400,5,tree,,tree conv S,tree oneway S,3000,-0.866667,0.436876
+multi,signs,400,5,tree,,tree conv S,tree fresh S,3000,-0.433333,0.43836
+multi,signs,400,5,tree,,tree conv S,tree conv S corrected_folds,3000,1.23333,0.201505
+multi,signs,400,5,tree,,tree fresh S,true,3000,0.2,0.437147
+multi,signs,400,5,tree,,tree oneway S,true,3000,0.633333,0.467713
+multi,signs,400,5,tree,,tree conv S,tree conv T,3000,-0.1,0.310907
+multi,signs,400,5,tree,,tree conv S,true,3000,-0.233333,0.428153
+multi,signs,400,5,tree,,tree conv T,true,3000,-0.133333,0.424257
+multi,signs,400,5,tree,many,tree conv S,tree oneway S,200000,-0.0045,0.0517904
+multi,signs,400,5,tree,many,tree conv S,tree fresh S,200000,-0.124,0.0529898
+multi,signs,400,5,tree,many,tree conv S,tree conv S corrected_folds,200000,1.2995,0.025324
+multi,signs,400,5,tree,many,tree fresh S,true,200000,0.0065,0.0534626
+multi,signs,400,5,tree,many,tree oneway S,true,200000,-0.113,0.0554476
+multi,signs,400,5,tree,many,tree conv S,tree conv T,200000,0.06,0.0384055
+multi,signs,400,5,tree,many,tree conv S,true,200000,-0.1175,0.05349
+multi,signs,400,5,tree,many,tree conv T,true,200000,-0.1775,0.0531422
+multi,signs,400,5,xgb,,xgb conv S,xgb oneway S,3000,-0.266667,0.394375
+multi,signs,400,5,xgb,,xgb conv S,xgb fresh S,3000,-0.0333333,0.409606
+multi,signs,400,5,xgb,,xgb conv S,xgb conv S corrected_folds,3000,0.833333,0.165971
+multi,signs,400,5,xgb,,xgb fresh S,true,3000,0.166667,0.409596
+multi,signs,400,5,xgb,,xgb oneway S,true,3000,0.4,0.434552
+multi,signs,400,5,xgb,,xgb conv S,xgb conv T,3000,0.266667,0.205423
+multi,signs,400,5,xgb,,xgb conv S,true,3000,0.133333,0.402761
+multi,signs,400,5,xgb,,xgb conv T,true,3000,-0.133333,0.394398
+multi,t4,400,5,enet,,enet conv L,enet oneway L,3000,0.0333333,0.292498
+multi,t4,400,5,enet,,enet conv L,enet fresh L,3000,0.5,0.303544
+multi,t4,400,5,enet,,enet conv L,enet conv L corrected_folds,3000,0.166667,0.0744735
+multi,t4,400,5,enet,,enet fresh L,true,3000,0,0.371184
+multi,t4,400,5,enet,,enet oneway L,true,3000,0.466667,0.431965
+multi,t4,400,5,enet,,enet conv L,enet conv D,3000,0,0.0816497
+multi,t4,400,5,enet,,enet conv L,true,3000,0.5,0.392888
+multi,t4,400,5,enet,,enet conv D,true,3000,0.5,0.395706
+multi,t4,400,5,krr,,krr conv L,krr oneway L,3000,-0.633333,0.296047
+multi,t4,400,5,krr,,krr conv L,krr fresh L,3000,0.0666667,0.323176
+multi,t4,400,5,krr,,krr conv L,krr conv L corrected_folds,3000,0.3,0.0998499
+multi,t4,400,5,krr,,krr fresh L,true,3000,0.266667,0.432022
+multi,t4,400,5,krr,,krr oneway L,true,3000,0.966667,0.462745
+multi,t4,400,5,krr,,krr conv L,krr conv D,3000,0.1,0.0745132
+multi,t4,400,5,krr,,krr conv L,true,3000,0.333333,0.44468
+multi,t4,400,5,krr,,krr conv D,true,3000,0.233333,0.440938
+multi,t4,400,5,lasso,,lasso conv L,lasso oneway L,3000,-0.0333333,0.303681
+multi,t4,400,5,lasso,,lasso conv L,lasso fresh L,3000,0.433333,0.307216
+multi,t4,400,5,lasso,,lasso conv L,lasso conv L corrected_folds,3000,0.2,0.081568
+multi,t4,400,5,lasso,,lasso fresh L,true,3000,0.0333333,0.372677
+multi,t4,400,5,lasso,,lasso oneway L,true,3000,0.5,0.425474
+multi,t4,400,5,lasso,,lasso conv L,lasso conv D,3000,-0.0333333,0.0999981
+multi,t4,400,5,lasso,,lasso conv L,true,3000,0.466667,0.382876
+multi,t4,400,5,lasso,,lasso conv D,true,3000,0.5,0.38431
+multi,t4,400,5,nn,,nn conv S,nn oneway S,3000,-0.166667,0.390145
+multi,t4,400,5,nn,,nn conv S,nn fresh S,3000,-0.1,0.422949
+multi,t4,400,5,nn,,nn conv S,nn conv S corrected_folds,3000,1.13333,0.193261
+multi,t4,400,5,nn,,nn fresh S,true,3000,0.0333333,0.398608
+multi,t4,400,5,nn,,nn oneway S,true,3000,0.1,0.422949
+multi,t4,400,5,nn,,nn conv S,nn conv T,3000,0.266667,0.188499
+multi,t4,400,5,nn,,nn conv S,true,3000,-0.0666667,0.391576
+multi,t4,400,5,nn,,nn conv T,true,3000,-0.333333,0.385813
+multi,t4,400,5,rf,,rf conv S,rf oneway S,3000,0.0666667,0.29814
+multi,t4,400,5,rf,,rf conv S,rf fresh S,3000,-0.1,0.384414
+multi,t4,400,5,rf,,rf conv S,rf conv S corrected_folds,3000,0.7,0.152217
+multi,t4,400,5,rf,,rf fresh S,true,3000,0.166667,0.430751
+multi,t4,400,5,rf,,rf oneway S,true,3000,0,0.442217
+multi,t4,400,5,rf,,rf conv S,rf conv T,3000,0.166667,0.21856
+multi,t4,400,5,rf,,rf conv S,true,3000,0.0666667,0.413654
+multi,t4,400,5,rf,,rf conv T,true,3000,-0.1,0.412307
+multi,t4,400,5,sb,,sb conv S,sb oneway S,3000,-0.733333,0.379823
+multi,t4,400,5,sb,,sb conv S,sb fresh S,3000,0,0.402768
+multi,t4,400,5,sb,,sb conv S,sb conv S corrected_folds,3000,0.766667,0.159247
+multi,t4,400,5,sb,,sb fresh S,true,3000,-0.0666667,0.416331
+multi,t4,400,5,sb,,sb oneway S,true,3000,0.666667,0.421461
+multi,t4,400,5,sb,,sb conv S,sb conv T,3000,-0.166667,0.197179
+multi,t4,400,5,sb,,sb conv S,true,3000,-0.0666667,0.394403
+multi,t4,400,5,sb,,sb conv T,true,3000,0.1,0.409603
+multi,t4,400,5,tree,,tree conv S,tree oneway S,3000,0.8,0.429222
+multi,t4,400,5,tree,,tree conv S,tree fresh S,3000,0.2,0.466652
+multi,t4,400,5,tree,,tree conv S,tree conv S corrected_folds,3000,1.5,0.221923
+multi,t4,400,5,tree,,tree fresh S,true,3000,0.366667,0.455777
+multi,t4,400,5,tree,,tree oneway S,true,3000,-0.233333,0.433312
+multi,t4,400,5,tree,,tree conv S,tree conv T,3000,-0.266667,0.343153
+multi,t4,400,5,tree,,tree conv S,true,3000,0.566667,0.44335
+multi,t4,400,5,tree,,tree conv T,true,3000,0.833333,0.450668
+multi,t4,400,5,xgb,,xgb conv S,xgb oneway S,3000,0.233333,0.36966
+multi,t4,400,5,xgb,,xgb conv S,xgb fresh S,3000,0.233333,0.422931
+multi,t4,400,5,xgb,,xgb conv S,xgb conv S corrected_folds,3000,0.766667,0.159247
+multi,t4,400,5,xgb,,xgb fresh S,true,3000,-0.2,0.402752
+multi,t4,400,5,xgb,,xgb oneway S,true,3000,-0.2,0.41364
+multi,t4,400,5,xgb,,xgb conv S,xgb conv T,3000,-0.3,0.233269
+multi,t4,400,5,xgb,,xgb conv S,true,3000,0.0333333,0.392994
+multi,t4,400,5,xgb,,xgb conv T,true,3000,0.333333,0.408203
+pilot,chi2,400,1,enet,,enet conv L,enet oneway L,3000,0.366667,0.26449
+pilot,chi2,400,1,enet,,enet conv L,enet fresh L,3000,0.2,0.323158
+pilot,chi2,400,1,enet,,enet conv L,enet conv L corrected_folds,3000,0,0
+pilot,chi2,400,1,enet,,enet fresh L,true,3000,0.766667,0.32115
+pilot,chi2,400,1,enet,,enet oneway L,true,3000,0.6,0.364984
+pilot,chi2,400,1,enet,,enet conv L,enet conv D,3000,-0.3,0.137328
+pilot,chi2,400,1,enet,,enet conv L,true,3000,0.966667,0.360123
+pilot,chi2,400,1,enet,,enet conv D,true,3000,1.26667,0.358265
+pilot,chi2,400,1,krr,,krr conv L,krr oneway L,3000,0.0666667,0.266664
+pilot,chi2,400,1,krr,,krr conv L,krr fresh L,3000,0.166667,0.338283
+pilot,chi2,400,1,krr,,krr conv L,krr conv L corrected_folds,3000,0.4,0.115239
+pilot,chi2,400,1,krr,,krr fresh L,true,3000,0.333333,0.343134
+pilot,chi2,400,1,krr,,krr oneway L,true,3000,0.433333,0.387218
+pilot,chi2,400,1,krr,,krr conv L,krr conv D,3000,0,0.163299
+pilot,chi2,400,1,krr,,krr conv L,true,3000,0.5,0.372566
+pilot,chi2,400,1,krr,,krr conv D,true,3000,0.5,0.363509
+pilot,chi2,400,1,lasso,,lasso conv L,lasso oneway L,3000,0.566667,0.264373
+pilot,chi2,400,1,lasso,,lasso conv L,lasso fresh L,3000,0.266667,0.333298
+pilot,chi2,400,1,lasso,,lasso conv L,lasso conv L corrected_folds,3000,0.133333,0.0666222
+pilot,chi2,400,1,lasso,,lasso fresh L,true,3000,0.833333,0.324537
+pilot,chi2,400,1,lasso,,lasso oneway L,true,3000,0.533333,0.361962
+pilot,chi2,400,1,lasso,,lasso conv L,lasso conv D,3000,-0.2,0.156305
+pilot,chi2,400,1,lasso,,lasso conv L,true,3000,1.1,0.363069
+pilot,chi2,400,1,lasso,,lasso conv D,true,3000,1.3,0.356671
+pilot,chi2,400,1,nn,,nn conv S,nn oneway S,3000,-0.0333333,0.296273
+pilot,chi2,400,1,nn,,nn conv S,nn fresh S,3000,-0.0666667,0.374164
+pilot,chi2,400,1,nn,,nn conv S,nn conv S corrected_folds,3000,0.3,0.0998499
+pilot,chi2,400,1,nn,,nn fresh S,true,3000,1.2,0.329255
+pilot,chi2,400,1,nn,,nn oneway S,true,3000,1.16667,0.398039
+pilot,chi2,400,1,nn,,nn conv S,nn conv T,3000,-0.166667,0.276871
+pilot,chi2,400,1,nn,,nn conv S,true,3000,1.13333,0.373593
+pilot,chi2,400,1,nn,,nn conv T,true,3000,1.3,0.337463
+pilot,chi2,400,1,rf,,rf conv S,rf oneway S,3000,1,0.355434
+pilot,chi2,400,1,rf,,rf conv S,rf fresh S,3000,0.966667,0.457918
+pilot,chi2,400,1,rf,,rf conv S,rf conv S corrected_folds,3000,1.2,0.198796
+pilot,chi2,400,1,rf,,rf fresh S,true,3000,0.8,0.364856
+pilot,chi2,400,1,rf,,rf oneway S,true,3000,0.766667,0.389905
+pilot,chi2,400,1,rf,,rf conv S,rf conv T,3000,0.5,0.38431
+pilot,chi2,400,1,rf,,rf conv S,true,3000,1.76667,0.419078
+pilot,chi2,400,1,rf,,rf conv T,true,3000,1.26667,0.367452
+pilot,chi2,400,1,rf,recip,rf conv S,rf conv S corrected_blocks,400,0,0
+pilot,chi2,400,1,rf,recip,rf conv S,true,400,2,0.994987
+pilot,chi2,400,1,sb,,sb conv S,sb oneway S,3000,0,0.294392
+pilot,chi2,400,1,sb,,sb conv S,sb fresh S,3000,0.5,0.381408
+pilot,chi2,400,1,sb,,sb conv S,sb conv S corrected_folds,3000,0.733333,0.155773
+pilot,chi2,400,1,sb,,sb fresh S,true,3000,0.5,0.324765
+pilot,chi2,400,1,sb,,sb oneway S,true,3000,1,0.396793
+pilot,chi2,400,1,sb,,sb conv S,sb conv T,3000,0.3,0.344759
+pilot,chi2,400,1,sb,,sb conv S,true,3000,1,0.393983
+pilot,chi2,400,1,sb,,sb conv T,true,3000,0.7,0.328046
+pilot,chi2,400,1,tree,,tree conv S,tree oneway S,3000,0.666667,0.364945
+pilot,chi2,400,1,tree,,tree conv S,tree fresh S,3000,0.8,0.449454
+pilot,chi2,400,1,tree,,tree conv S,tree conv S corrected_folds,3000,1.13333,0.193261
+pilot,chi2,400,1,tree,,tree fresh S,true,3000,0.9,0.366298
+pilot,chi2,400,1,tree,,tree oneway S,true,3000,1.03333,0.381051
+pilot,chi2,400,1,tree,,tree conv S,tree conv T,3000,0.566667,0.351036
+pilot,chi2,400,1,tree,,tree conv S,true,3000,1.7,0.400185
+pilot,chi2,400,1,tree,,tree conv T,true,3000,1.13333,0.379495
+pilot,chi2,400,1,tree,recip,tree conv S,tree conv S corrected_blocks,400,1,0.497494
+pilot,chi2,400,1,tree,recip,tree conv S,true,400,2,0.994987
+pilot,chi2,400,1,xgb,,xgb conv S,xgb oneway S,3000,0.533333,0.346273
+pilot,chi2,400,1,xgb,,xgb conv S,xgb fresh S,3000,0.766667,0.425341
+pilot,chi2,400,1,xgb,,xgb conv S,xgb conv S corrected_folds,3000,0.8,0.162645
+pilot,chi2,400,1,xgb,,xgb fresh S,true,3000,0.533333,0.329839
+pilot,chi2,400,1,xgb,,xgb oneway S,true,3000,0.766667,0.372415
+pilot,chi2,400,1,xgb,,xgb conv S,xgb conv T,3000,0.333333,0.329927
+pilot,chi2,400,1,xgb,,xgb conv S,true,3000,1.3,0.38657
+pilot,chi2,400,1,xgb,,xgb conv T,true,3000,0.966667,0.353898
+pilot,chi2,400,1,xgb,recip,xgb conv S,xgb conv S corrected_blocks,400,0.25,0.249687
+pilot,chi2,400,1,xgb,recip,xgb conv S,true,400,1.25,0.966227
+real:earnings,boot,616,6,nn,,nn conv S,nn oneway S,2000,0.25,0.444375
+real:earnings,boot,616,6,nn,,nn conv S,nn fresh S,2000,-0.25,0.507414
+real:earnings,boot,616,6,nn,,nn conv S,nn conv S corrected_folds,2000,1,0.222486
+real:earnings,boot,616,6,nn,,nn fresh S,true,2000,-0.15,0.497482
+real:earnings,boot,616,6,nn,,nn oneway S,true,2000,-0.65,0.492228
+real:earnings,boot,616,6,nn,,nn conv S,nn conv T,2000,-0.25,0.396823
+real:earnings,boot,616,6,nn,,nn conv S,true,2000,-0.4,0.463595
+real:earnings,boot,616,6,nn,,nn conv T,true,2000,-0.15,0.460965
+real:earnings,boot,616,6,rf,,rf conv S,rf oneway S,2000,0.1,0.387292
+real:earnings,boot,616,6,rf,,rf conv S,rf fresh S,2000,-0.1,0.447208
+real:earnings,boot,616,6,rf,,rf conv S,rf conv S corrected_folds,2000,0.7,0.186427
+real:earnings,boot,616,6,rf,,rf fresh S,true,2000,-0.2,0.452747
+real:earnings,boot,616,6,rf,,rf oneway S,true,2000,-0.4,0.452681
+real:earnings,boot,616,6,rf,,rf conv S,rf conv T,2000,-0.35,0.363921
+real:earnings,boot,616,6,rf,,rf conv S,true,2000,-0.3,0.441537
+real:earnings,boot,616,6,rf,,rf conv T,true,2000,0.05,0.396861
+real:earnings,boot,616,6,sb,,sb conv S,sb oneway S,2000,0.35,0.476905
+real:earnings,boot,616,6,sb,,sb conv S,sb fresh S,2000,0.4,0.494894
+real:earnings,boot,616,6,sb,,sb conv S,sb conv S corrected_folds,2000,0.9,0.211175
+real:earnings,boot,616,6,sb,,sb fresh S,true,2000,-0.25,0.455487
+real:earnings,boot,616,6,sb,,sb oneway S,true,2000,-0.2,0.533835
+real:earnings,boot,616,6,sb,,sb conv S,sb conv T,2000,0,0.367423
+real:earnings,boot,616,6,sb,,sb conv S,true,2000,0.15,0.487328
+real:earnings,boot,616,6,sb,,sb conv T,true,2000,0.15,0.449987
+real:earnings,boot,616,6,xgb,,xgb conv S,xgb oneway S,2000,-0.2,0.367396
+real:earnings,boot,616,6,xgb,,xgb conv S,xgb fresh S,2000,-0.4,0.463595
+real:earnings,boot,616,6,xgb,,xgb conv S,xgb conv S corrected_folds,2000,0.3,0.122291
+real:earnings,boot,616,6,xgb,,xgb fresh S,true,2000,-0.25,0.444375
+real:earnings,boot,616,6,xgb,,xgb oneway S,true,2000,-0.45,0.476863
+real:earnings,boot,616,6,xgb,,xgb conv S,xgb conv T,2000,-0.55,0.31992
+real:earnings,boot,616,6,xgb,,xgb conv S,true,2000,-0.65,0.432769
+real:earnings,boot,616,6,xgb,,xgb conv T,true,2000,-0.1,0.399994
+real:smoking,boot,807,6,nn,,nn conv S,nn oneway S,2000,0.05,0.466368
+real:smoking,boot,807,6,nn,,nn conv S,nn fresh S,2000,0,0.52915
+real:smoking,boot,807,6,nn,,nn conv S,nn conv S corrected_folds,2000,0.95,0.216907
+real:smoking,boot,807,6,nn,,nn fresh S,true,2000,0,0.474342
+real:smoking,boot,807,6,nn,,nn oneway S,true,2000,-0.05,0.526782
+real:smoking,boot,807,6,nn,,nn conv S,nn conv T,2000,0.55,0.396672
+real:smoking,boot,807,6,nn,,nn conv S,true,2000,0,0.5
+real:smoking,boot,807,6,nn,,nn conv T,true,2000,-0.55,0.44424
+real:smoking,boot,807,6,rf,,rf conv S,rf oneway S,2000,-0.1,0.387292
+real:smoking,boot,807,6,rf,,rf conv S,rf fresh S,2000,-0.45,0.482078
+real:smoking,boot,807,6,rf,,rf conv S,rf conv S corrected_folds,2000,0.6,0.172685
+real:smoking,boot,807,6,rf,,rf fresh S,true,2000,0.45,0.507345
+real:smoking,boot,807,6,rf,,rf oneway S,true,2000,0.1,0.543134
+real:smoking,boot,807,6,rf,,rf conv S,rf conv T,2000,0.2,0.399975
+real:smoking,boot,807,6,rf,,rf conv S,true,2000,0,0.5
+real:smoking,boot,807,6,rf,,rf conv T,true,2000,-0.2,0.447191
+real:smoking,boot,807,6,sb,,sb conv S,sb oneway S,2000,-0.55,0.517058
+real:smoking,boot,807,6,sb,,sb conv S,sb fresh S,2000,0,0.489898
+real:smoking,boot,807,6,sb,,sb conv S,sb conv S corrected_folds,2000,0.8,0.199198
+real:smoking,boot,807,6,sb,,sb fresh S,true,2000,-0.6,0.474152
+real:smoking,boot,807,6,sb,,sb oneway S,true,2000,-0.05,0.56347
+real:smoking,boot,807,6,sb,,sb conv S,sb conv T,2000,-0.2,0.406177
+real:smoking,boot,807,6,sb,,sb conv S,true,2000,-0.6,0.494793
+real:smoking,boot,807,6,sb,,sb conv T,true,2000,-0.4,0.489816
+real:smoking,boot,807,6,xgb,,xgb conv S,xgb oneway S,2000,-0.2,0.479562
+real:smoking,boot,807,6,xgb,,xgb conv S,xgb fresh S,2000,0,0.524404
+real:smoking,boot,807,6,xgb,,xgb conv S,xgb conv S corrected_folds,2000,1,0.222486
+real:smoking,boot,807,6,xgb,,xgb fresh S,true,2000,0.15,0.471687
+real:smoking,boot,807,6,xgb,,xgb oneway S,true,2000,0.35,0.526725
+real:smoking,boot,807,6,xgb,,xgb conv S,xgb conv T,2000,0,0.430116
+real:smoking,boot,807,6,xgb,,xgb conv S,true,2000,0.15,0.487328
+real:smoking,boot,807,6,xgb,,xgb conv T,true,2000,0.15,0.433
+real:wage1976,boot,526,6,nn,,nn conv S,nn oneway S,2000,0.25,0.526753
+real:wage1976,boot,526,6,nn,,nn conv S,nn fresh S,2000,-0.3,0.608239
+real:wage1976,boot,526,6,nn,,nn conv S,nn conv S corrected_folds,2000,0.9,0.211175
+real:wage1976,boot,526,6,nn,,nn fresh S,true,2000,2,0.545894
+real:wage1976,boot,526,6,nn,,nn oneway S,true,2000,1.45,0.575716
+real:wage1976,boot,526,6,nn,,nn conv S,nn conv T,2000,0.5,0.429971
+real:wage1976,boot,526,6,nn,,nn conv S,true,2000,1.7,0.55996
+real:wage1976,boot,526,6,nn,,nn conv T,true,2000,1.2,0.509195
+real:wage1976,boot,526,6,rf,,rf conv S,rf oneway S,2000,-0.8,0.405808
+real:wage1976,boot,526,6,rf,,rf conv S,rf fresh S,2000,-1,0.463141
+real:wage1976,boot,526,6,rf,,rf conv S,rf conv S corrected_folds,2000,0.45,0.149662
+real:wage1976,boot,526,6,rf,,rf fresh S,true,2000,1.6,0.440136
+real:wage1976,boot,526,6,rf,,rf oneway S,true,2000,1.4,0.457187
+real:wage1976,boot,526,6,rf,,rf conv S,rf conv T,2000,0.1,0.331655
+real:wage1976,boot,526,6,rf,,rf conv S,true,2000,0.6,0.429907
+real:wage1976,boot,526,6,rf,,rf conv T,true,2000,0.5,0.406048
+real:wage1976,boot,526,6,sb,,sb conv S,sb oneway S,2000,1.05,0.535676
+real:wage1976,boot,526,6,sb,,sb conv S,sb fresh S,2000,1.05,0.589024
+real:wage1976,boot,526,6,sb,,sb conv S,sb conv S corrected_folds,2000,1.4,0.262717
+real:wage1976,boot,526,6,sb,,sb fresh S,true,2000,1.25,0.549289
+real:wage1976,boot,526,6,sb,,sb oneway S,true,2000,1.25,0.571593
+real:wage1976,boot,526,6,sb,,sb conv S,sb conv T,2000,0.2,0.447191
+real:wage1976,boot,526,6,sb,,sb conv S,true,2000,2.3,0.558887
+real:wage1976,boot,526,6,sb,,sb conv T,true,2000,2.1,0.536465
+real:wage1976,boot,526,6,xgb,,xgb conv S,xgb oneway S,2000,-0.4,0.435798
+real:wage1976,boot,526,6,xgb,,xgb conv S,xgb fresh S,2000,-0.7,0.479328
+real:wage1976,boot,526,6,xgb,,xgb conv S,xgb conv S corrected_folds,2000,0.65,0.179691
+real:wage1976,boot,526,6,xgb,,xgb fresh S,true,2000,1.1,0.446537
+real:wage1976,boot,526,6,xgb,,xgb oneway S,true,2000,0.8,0.474004
+real:wage1976,boot,526,6,xgb,,xgb conv S,xgb conv T,2000,-0.55,0.349784
+real:wage1976,boot,526,6,xgb,,xgb conv S,true,2000,0.4,0.452681
+real:wage1976,boot,526,6,xgb,,xgb conv T,true,2000,0.95,0.455026
+real:women1975,boot,428,5,nn,,nn conv S,nn oneway S,2000,0.2,0.46902
+real:women1975,boot,428,5,nn,,nn conv S,nn fresh S,2000,0.65,0.580766
+real:women1975,boot,428,5,nn,,nn conv S,nn conv S corrected_folds,2000,1.5,0.2718
+real:women1975,boot,428,5,nn,,nn fresh S,true,2000,-0.2,0.524385
+real:women1975,boot,428,5,nn,,nn oneway S,true,2000,0.25,0.492411
+real:women1975,boot,428,5,nn,,nn conv S,nn conv T,2000,-0.95,0.460488
+real:women1975,boot,428,5,nn,,nn conv S,true,2000,0.45,0.517106
+real:women1975,boot,428,5,nn,,nn conv T,true,2000,1.4,0.483756
+real:women1975,boot,428,5,rf,,rf conv S,rf oneway S,2000,0.45,0.383925
+real:women1975,boot,428,5,rf,,rf conv S,rf fresh S,2000,1.35,0.476013
+real:women1975,boot,428,5,rf,,rf conv S,rf conv S corrected_folds,2000,0.65,0.179691
+real:women1975,boot,428,5,rf,,rf fresh S,true,2000,-0.2,0.418306
+real:women1975,boot,428,5,rf,,rf oneway S,true,2000,0.7,0.452499
+real:women1975,boot,428,5,rf,,rf conv S,rf conv T,2000,0.4,0.346295
+real:women1975,boot,428,5,rf,,rf conv S,true,2000,1.15,0.470998
+real:women1975,boot,428,5,rf,,rf conv T,true,2000,0.75,0.414992
+real:women1975,boot,428,5,sb,,sb conv S,sb oneway S,2000,1.45,0.496436
+real:women1975,boot,428,5,sb,,sb conv S,sb fresh S,2000,2.1,0.581201
+real:women1975,boot,428,5,sb,,sb conv S,sb conv S corrected_folds,2000,1.55,0.276222
+real:women1975,boot,428,5,sb,,sb fresh S,true,2000,-0.25,0.460943
+real:women1975,boot,428,5,sb,,sb oneway S,true,2000,0.4,0.489816
+real:women1975,boot,428,5,sb,,sb conv S,sb conv T,2000,-0.15,0.444397
+real:women1975,boot,428,5,sb,,sb conv S,true,2000,1.85,0.520374
+real:women1975,boot,428,5,sb,,sb conv T,true,2000,2,0.461519
+real:women1975,boot,428,5,xgb,,xgb conv S,xgb oneway S,2000,0.05,0.444408
+real:women1975,boot,428,5,xgb,,xgb conv S,xgb fresh S,2000,0.45,0.558926
+real:women1975,boot,428,5,xgb,,xgb conv S,xgb conv S corrected_folds,2000,0.8,0.199198
+real:women1975,boot,428,5,xgb,,xgb fresh S,true,2000,0,0.474342
+real:women1975,boot,428,5,xgb,,xgb oneway S,true,2000,0.4,0.489816
+real:women1975,boot,428,5,xgb,,xgb conv S,xgb conv T,2000,-0.65,0.409009
+real:women1975,boot,428,5,xgb,,xgb conv S,true,2000,0.45,0.482078
+real:women1975,boot,428,5,xgb,,xgb conv T,true,2000,1.1,0.457597

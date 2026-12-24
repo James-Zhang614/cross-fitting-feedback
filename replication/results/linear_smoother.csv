@@ -1,0 +1,7 @@
+penalty,variance,complexity_noise,complexity_feedback,share_simulated,share_se,share_formula
+0.1,constant,0.006288,0.003116,0.07589,0.002062,0.0788
+0.1,varying,0.006189,0.002841,0.09046,0.003721,0.07185
+0.01,constant,0.03372,0.02205,0.4452,0.01798,0.5213
+0.01,varying,0.0334,0.01947,0.4453,0.02027,0.4605
+0.001,constant,0.1456,0.09308,1.008,0.08475,1.738
+0.001,varying,0.1502,0.08282,0.991,0.1024,1.533

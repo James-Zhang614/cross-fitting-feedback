@@ -1,0 +1,17 @@
+n,cells,variance,label,hidden_share,se,minus_true_errors,minus_true_errors_se
+400,10,0.2(1+x^2),"square, true errors",6.909,0.2173,,
+400,10,0.2(1+x^2),"square, pilot residuals",8.813,0.2413,1.904,0.05706
+400,10,0.2(1+x^2),"tilted, true errors",-0.004882,0.1963,,
+400,10,0.2(1+x^2),"tilted, pilot residuals",2.01,0.2313,2.015,0.09875
+400,10,constant,"square, true errors",6.891,0.2291,,
+400,10,constant,"square, pilot residuals",8.824,0.2537,1.933,0.05601
+400,10,constant,"tilted, true errors",-0.2731,0.2002,,
+400,10,constant,"tilted, pilot residuals",1.7,0.2351,1.973,0.1013
+800,20,0.2(1+x^2),"square, true errors",6.844,0.3029,,
+800,20,0.2(1+x^2),"square, pilot residuals",7.784,0.323,0.9394,0.04772
+800,20,0.2(1+x^2),"tilted, true errors",-0.3638,0.2771,,
+800,20,0.2(1+x^2),"tilted, pilot residuals",0.6348,0.2989,0.9986,0.09152
+1600,40,0.2(1+x^2),"square, true errors",7.199,0.4214,,
+1600,40,0.2(1+x^2),"square, pilot residuals",7.643,0.4349,0.4446,0.04246
+1600,40,0.2(1+x^2),"tilted, true errors",-0.1651,0.387,,
+1600,40,0.2(1+x^2),"tilted, pilot residuals",0.3471,0.4013,0.5122,0.08939

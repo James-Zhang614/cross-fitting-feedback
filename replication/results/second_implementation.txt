@@ -1,0 +1,6 @@
+xgb    conventional square  rejection 5.18 (0.13)  variance relative to true weights 1.594  calibration 0.951
+xgb    one-way square       rejection 4.91 (0.12)  variance relative to true weights 1.833  calibration 0.937
+xgb    fresh square         rejection 4.57 (0.12)  variance relative to true weights 1.455  calibration 0.961
+xgb    conventional tilted  rejection 5.04 (0.13)  variance relative to true weights 1.425  calibration 0.947
+xgb    true weights         rejection 4.85 (0.12)  variance relative to true weights 1.000  calibration 0.942
+conventional minus one-way 0.27 (0.12); conventional minus fresh 0.61 (0.14); conventional minus tilted 0.14 (0.11)

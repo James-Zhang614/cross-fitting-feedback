@@ -1,0 +1,9 @@
+design,label,mean_slope,share_percent
+learners,square,0,0
+learners,tilted,-1.631,1.601
+learners,log,-0.9449,0.5373
+learners,decorrelated log,-1.448,1.262
+one_regressor,square,0,0
+one_regressor,tilted,-1.631,1.663
+one_regressor,log,-0.9449,0.5581
+one_regressor,decorrelated log,-1.448,1.311

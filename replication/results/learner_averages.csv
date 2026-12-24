@@ -1,0 +1,423 @@
+dgp,law,n,p,tag,learners,reps,reps_max,quantity,value,se
+multi,chi2,100,5,,8,4000,4000,rej conv,5.65,0.280986
+multi,chi2,100,5,,8,4000,4000,variance conv,0.963964,0.0303498
+multi,chi2,100,5,,8,4000,4000,rej corrected conv,4.2375,0.234777
+multi,chi2,100,5,,8,4000,4000,share conv,0.0748651,0.0228726
+multi,chi2,100,5,,8,4000,4000,rej oneway,5.2375,0.262086
+multi,chi2,100,5,,8,4000,4000,variance oneway,1.25942,0.0351473
+multi,chi2,100,5,,8,4000,4000,rej fresh,4.975,0.255761
+multi,chi2,100,5,,8,4000,4000,variance fresh,0.708975,0.0143903
+multi,chi2,100,5,,8,4000,4000,rej dec,5.70937,0.285566
+multi,chi2,100,5,,8,4000,4000,variance dec,0.892977,0.0315284
+multi,chi2,100,5,,8,4000,4000,rej conv - fresh,0.675,0.225657
+multi,chi2,100,5,,8,4000,4000,rej conv - oneway,0.4125,0.186236
+multi,chi2,100,5,,8,4000,4000,rej conv - dec,-0.059375,0.0986684
+multi,chi2,100,5,,8,4000,4000,rej conv - corrected conv,1.4125,0.0896458
+multi,chi2,1600,5,,4,6000,6000,rej conv,5.425,0.239627
+multi,chi2,1600,5,,4,6000,6000,variance conv,0.420542,0.00758833
+multi,chi2,1600,5,,4,6000,6000,rej corrected conv,4.95417,0.227737
+multi,chi2,1600,5,,4,6000,6000,share conv,0.0236397,0.000844103
+multi,chi2,1600,5,,4,6000,6000,rej oneway,5.2625,0.230908
+multi,chi2,1600,5,,4,6000,6000,variance oneway,0.445375,0.0077157
+multi,chi2,1600,5,,4,6000,6000,rej fresh,5.39167,0.238664
+multi,chi2,1600,5,,4,6000,6000,variance fresh,0.41236,0.00755078
+multi,chi2,1600,5,,4,6000,6000,rej dec,5.63333,0.252878
+multi,chi2,1600,5,,4,6000,6000,variance dec,0.397563,0.00727333
+multi,chi2,1600,5,,4,6000,6000,rej conv - fresh,0.0333333,0.161803
+multi,chi2,1600,5,,4,6000,6000,rej conv - oneway,0.1625,0.125191
+multi,chi2,1600,5,,4,6000,6000,rej conv - dec,-0.208333,0.123714
+multi,chi2,1600,5,,4,6000,6000,rej conv - corrected conv,0.470833,0.0461865
+multi,chi2,1600,5,many,1,120000,120000,rej conv,5.03667,0.0631334
+multi,chi2,1600,5,many,1,120000,120000,variance conv,0.501064,0.00202499
+multi,chi2,1600,5,many,1,120000,120000,rej corrected conv,4.06833,0.0570294
+multi,chi2,1600,5,many,1,120000,120000,share conv,0.0222588,0.000926479
+multi,chi2,1600,5,many,1,120000,120000,rej oneway,4.90417,0.0623409
+multi,chi2,1600,5,many,1,120000,120000,variance oneway,0.532147,0.00217651
+multi,chi2,1600,5,many,1,120000,120000,rej fresh,4.96417,0.0627013
+multi,chi2,1600,5,many,1,120000,120000,variance fresh,0.490601,0.00197234
+multi,chi2,1600,5,many,1,120000,120000,rej ring,5.13,0.0900632
+multi,chi2,1600,5,many,1,120000,120000,variance ring,0.53877,0.00315448
+multi,chi2,1600,5,many,1,120000,120000,rej own,16.3917,0.151133
+multi,chi2,1600,5,many,1,120000,120000,variance own,0.756726,0.00505149
+multi,chi2,1600,5,many,1,120000,120000,rej dec,5.00167,0.0629252
+multi,chi2,1600,5,many,1,120000,120000,variance dec,0.458101,0.00187798
+multi,chi2,1600,5,many,1,120000,120000,rej corrected dec,4.16333,0.0815475
+multi,chi2,1600,5,many,1,120000,120000,share dec,0.00661807,0.000928013
+multi,chi2,1600,5,many,1,120000,120000,rej conv - fresh,0.0725,0.0647481
+multi,chi2,1600,5,many,1,120000,120000,rej conv - oneway,0.1325,0.0617499
+multi,chi2,1600,5,many,1,120000,120000,rej ring - oneway,0.225833,0.0920442
+multi,chi2,1600,5,many,1,120000,120000,rej conv - dec,0.035,0.0595585
+multi,chi2,1600,5,many,1,120000,120000,rej conv - corrected conv,0.968333,0.0282689
+multi,chi2,1600,5,many,1,120000,120000,rej own - conv,11.355,0.152384
+multi,chi2,200,5,,8,4000,4000,rej conv,5.25,0.27046
+multi,chi2,200,5,,8,4000,4000,variance conv,0.646006,0.0155219
+multi,chi2,200,5,,8,4000,4000,rej corrected conv,4.19688,0.238732
+multi,chi2,200,5,,8,4000,4000,share conv,0.213581,0.146698
+multi,chi2,200,5,,8,4000,4000,rej oneway,4.8875,0.249657
+multi,chi2,200,5,,8,4000,4000,variance oneway,0.816844,0.020747
+multi,chi2,200,5,,8,4000,4000,rej fresh,5.00312,0.262764
+multi,chi2,200,5,,8,4000,4000,variance fresh,0.568715,0.0130893
+multi,chi2,200,5,,8,4000,4000,rej dec,5.25,0.275646
+multi,chi2,200,5,,8,4000,4000,variance dec,0.591264,0.0128086
+multi,chi2,200,5,,8,4000,4000,rej conv - fresh,0.246875,0.219362
+multi,chi2,200,5,,8,4000,4000,rej conv - oneway,0.3625,0.175241
+multi,chi2,200,5,,8,4000,4000,rej conv - dec,0,0.0966227
+multi,chi2,200,5,,8,4000,4000,rej conv - corrected conv,1.05312,0.0772202
+multi,chi2,400,100,,8,1000,1000,rej conv,4.575,0.468048
+multi,chi2,400,100,,8,1000,1000,variance conv,0.720482,0.0233273
+multi,chi2,400,100,,8,1000,1000,rej corrected conv,3.7,0.418028
+multi,chi2,400,100,,8,1000,1000,share conv,0.0344839,0.00715695
+multi,chi2,400,100,,8,1000,1000,rej oneway,4.3875,0.460604
+multi,chi2,400,100,,8,1000,1000,variance oneway,0.873876,0.028244
+multi,chi2,400,100,,8,1000,1000,rej fresh,3.975,0.437478
+multi,chi2,400,100,,8,1000,1000,variance fresh,0.649112,0.0212564
+multi,chi2,400,100,,8,1000,1000,rej dec,4.3375,0.45904
+multi,chi2,400,100,,8,1000,1000,variance dec,0.66122,0.0225639
+multi,chi2,400,100,,8,1000,1000,rej conv - fresh,0.6,0.321057
+multi,chi2,400,100,,8,1000,1000,rej conv - oneway,0.1875,0.267154
+multi,chi2,400,100,,8,1000,1000,rej conv - dec,0.2375,0.183132
+multi,chi2,400,100,,8,1000,1000,rej conv - corrected conv,0.875,0.112569
+multi,chi2,400,5,,8,6000,20000,rej conv,5.11646,0.155695
+multi,chi2,400,5,,8,6000,20000,variance conv,0.507011,0.00554962
+multi,chi2,400,5,,8,6000,20000,rej corrected conv,4.31417,0.141998
+multi,chi2,400,5,,8,6000,20000,share conv,0.0386755,0.00272305
+multi,chi2,400,5,,8,6000,20000,rej oneway,4.90771,0.149718
+multi,chi2,400,5,,8,6000,20000,variance oneway,0.596195,0.00678036
+multi,chi2,400,5,,8,6000,20000,rej fresh,4.7975,0.151603
+multi,chi2,400,5,,8,6000,20000,variance fresh,0.479275,0.00534925
+multi,chi2,400,5,,8,6000,20000,rej ring,5.13958,0.215206
+multi,chi2,400,5,,8,6000,20000,variance ring,0.609181,0.0099283
+multi,chi2,400,5,,8,6000,20000,rej own,14.1958,0.33128
+multi,chi2,400,5,,8,6000,20000,variance own,0.515899,0.00927952
+multi,chi2,400,5,,8,6000,20000,rej dec,5.15062,0.160089
+multi,chi2,400,5,,8,6000,20000,variance dec,0.471013,0.00525653
+multi,chi2,400,5,,8,6000,20000,rej corrected dec,4.54167,0.21125
+multi,chi2,400,5,,8,6000,20000,share dec,0.0208145,0.002
+multi,chi2,400,5,,8,6000,20000,rej conv - fresh,0.318958,0.112966
+multi,chi2,400,5,,8,6000,20000,rej conv - oneway,0.20875,0.0935849
+multi,chi2,400,5,,8,6000,20000,rej ring - oneway,0.231875,0.15368
+multi,chi2,400,5,,8,6000,20000,rej conv - dec,-0.0341667,0.0586368
+multi,chi2,400,5,,8,6000,20000,rej conv - corrected conv,0.802292,0.0387942
+multi,chi2,400,5,,8,6000,20000,rej own - conv,9.07937,0.265745
+multi,chi2,400,5,corr,8,300,1000,rej conv,5.17917,0.553196
+multi,chi2,400,5,corr,8,300,1000,variance conv,0.4893,0.0205508
+multi,chi2,400,5,corr,8,300,1000,rej corrected conv,4.13333,0.480385
+multi,chi2,400,5,corr,8,300,1000,share conv,0.0402867,0.0138595
+multi,chi2,400,5,corr,8,300,1000,rej dec,4.94583,0.548957
+multi,chi2,400,5,corr,8,300,1000,variance dec,0.452798,0.0193716
+multi,chi2,400,5,corr,8,300,1000,rej corrected dec,4.3625,0.515984
+multi,chi2,400,5,corr,8,300,1000,share dec,0.0204959,0.00419691
+multi,chi2,400,5,corr,8,300,1000,rej conv - dec,0.233333,0.203672
+multi,chi2,400,5,corr,8,300,1000,rej conv - corrected conv,1.04583,0.173519
+multi,chi2,400,5,insample,4,3000,3000,rej conv,4.99167,0.303384
+multi,chi2,400,5,insample,4,3000,3000,variance conv,0.522751,0.0124945
+multi,chi2,400,5,insample,4,3000,3000,rej corrected conv,4.025,0.268902
+multi,chi2,400,5,insample,4,3000,3000,share conv,0.0443391,0.00548307
+multi,chi2,400,5,insample,4,3000,3000,rej oneway,4.86667,0.295136
+multi,chi2,400,5,insample,4,3000,3000,variance oneway,0.623997,0.0159997
+multi,chi2,400,5,insample,4,3000,3000,rej fresh,4.74167,0.304033
+multi,chi2,400,5,insample,4,3000,3000,variance fresh,0.487077,0.0117168
+multi,chi2,400,5,insample,4,3000,3000,rej dec,4.925,0.307609
+multi,chi2,400,5,insample,4,3000,3000,variance dec,0.477508,0.011339
+multi,chi2,400,5,insample,4,3000,3000,rej conv - fresh,0.25,0.267667
+multi,chi2,400,5,insample,4,3000,3000,rej conv - oneway,0.125,0.207987
+multi,chi2,400,5,insample,4,3000,3000,rej conv - dec,0.0666667,0.138438
+multi,chi2,400,5,insample,4,3000,3000,rej conv - corrected conv,0.966667,0.0977222
+multi,chi2,400,5,recip,3,400,400,rej conv,4.91667,0.859172
+multi,chi2,400,5,recip,3,400,400,variance conv,0.549678,0.0442752
+multi,chi2,400,5,leaf2,1,3000,3000,rej conv,5.16667,0.404134
+multi,chi2,400,5,leaf2,1,3000,3000,variance conv,0.546193,0.0138461
+multi,chi2,400,5,leaf2,1,3000,3000,rej corrected conv,4.43333,0.375801
+multi,chi2,400,5,leaf2,1,3000,3000,share conv,0.0421451,0.00367161
+multi,chi2,400,5,leaf2,1,3000,3000,rej oneway,5.26667,0.407811
+multi,chi2,400,5,leaf2,1,3000,3000,variance oneway,0.587925,0.0143117
+multi,chi2,400,5,leaf2,1,3000,3000,rej fresh,4.66667,0.385093
+multi,chi2,400,5,leaf2,1,3000,3000,variance fresh,0.511045,0.0129163
+multi,chi2,400,5,leaf2,1,3000,3000,rej dec,4.96667,0.396652
+multi,chi2,400,5,leaf2,1,3000,3000,variance dec,0.485979,0.0113964
+multi,chi2,400,5,leaf2,1,3000,3000,rej corrected dec,4.36667,0.373095
+multi,chi2,400,5,leaf2,1,3000,3000,share dec,0.0125858,0.00218085
+multi,chi2,400,5,leaf2,1,3000,3000,rej conv - fresh,0.5,0.412209
+multi,chi2,400,5,leaf2,1,3000,3000,rej conv - oneway,-0.1,0.360551
+multi,chi2,400,5,leaf2,1,3000,3000,rej conv - dec,0.2,0.326578
+multi,chi2,400,5,leaf2,1,3000,3000,rej conv - corrected conv,0.733333,0.155773
+multi,chi2,400,5,leaf20,1,3000,3000,rej conv,4.93333,0.395388
+multi,chi2,400,5,leaf20,1,3000,3000,variance conv,0.559786,0.0104892
+multi,chi2,400,5,leaf20,1,3000,3000,rej corrected conv,4.53333,0.379817
+multi,chi2,400,5,leaf20,1,3000,3000,share conv,0.0241726,0.0022295
+multi,chi2,400,5,leaf20,1,3000,3000,rej oneway,5.3,0.409027
+multi,chi2,400,5,leaf20,1,3000,3000,variance oneway,0.65443,0.00989914
+multi,chi2,400,5,leaf20,1,3000,3000,rej fresh,4.56667,0.381144
+multi,chi2,400,5,leaf20,1,3000,3000,variance fresh,0.5259,0.0100193
+multi,chi2,400,5,leaf20,1,3000,3000,rej dec,4.9,0.394119
+multi,chi2,400,5,leaf20,1,3000,3000,variance dec,0.536384,0.00885937
+multi,chi2,400,5,leaf20,1,3000,3000,rej corrected dec,4.73333,0.387698
+multi,chi2,400,5,leaf20,1,3000,3000,share dec,0.0101003,0.00111259
+multi,chi2,400,5,leaf20,1,3000,3000,rej conv - fresh,0.366667,0.341499
+multi,chi2,400,5,leaf20,1,3000,3000,rej conv - oneway,-0.366667,0.26449
+multi,chi2,400,5,leaf20,1,3000,3000,rej conv - dec,0.0333333,0.247206
+multi,chi2,400,5,leaf20,1,3000,3000,rej conv - corrected conv,0.4,0.115239
+multi,chi2,400,5,leaf40,1,3000,3000,rej conv,5.13333,0.402899
+multi,chi2,400,5,leaf40,1,3000,3000,variance conv,0.623571,0.00891436
+multi,chi2,400,5,leaf40,1,3000,3000,rej corrected conv,4.86667,0.392845
+multi,chi2,400,5,leaf40,1,3000,3000,share conv,0.020487,0.00212236
+multi,chi2,400,5,leaf40,1,3000,3000,rej oneway,5.06667,0.400415
+multi,chi2,400,5,leaf40,1,3000,3000,variance oneway,0.778119,0.00915822
+multi,chi2,400,5,leaf40,1,3000,3000,rej fresh,5.2,0.405364
+multi,chi2,400,5,leaf40,1,3000,3000,variance fresh,0.584341,0.00886495
+multi,chi2,400,5,leaf40,1,3000,3000,rej dec,5.1,0.401659
+multi,chi2,400,5,leaf40,1,3000,3000,variance dec,0.610672,0.00747947
+multi,chi2,400,5,leaf40,1,3000,3000,rej corrected dec,4.9,0.394119
+multi,chi2,400,5,leaf40,1,3000,3000,share dec,0.00871823,0.00106824
+multi,chi2,400,5,leaf40,1,3000,3000,rej conv - fresh,-0.0666667,0.309118
+multi,chi2,400,5,leaf40,1,3000,3000,rej conv - oneway,0.0666667,0.278884
+multi,chi2,400,5,leaf40,1,3000,3000,rej conv - dec,0.0333333,0.223606
+multi,chi2,400,5,leaf40,1,3000,3000,rej conv - corrected conv,0.266667,0.0941551
+multi,chi2,400,5,leaf5,1,3000,3000,rej conv,5.36667,0.411447
+multi,chi2,400,5,leaf5,1,3000,3000,variance conv,0.530663,0.0129108
+multi,chi2,400,5,leaf5,1,3000,3000,rej corrected conv,4.56667,0.381144
+multi,chi2,400,5,leaf5,1,3000,3000,share conv,0.0375247,0.00291727
+multi,chi2,400,5,leaf5,1,3000,3000,rej oneway,5.23333,0.40659
+multi,chi2,400,5,leaf5,1,3000,3000,variance oneway,0.578046,0.0123103
+multi,chi2,400,5,leaf5,1,3000,3000,rej fresh,4.73333,0.387698
+multi,chi2,400,5,leaf5,1,3000,3000,variance fresh,0.501174,0.0120746
+multi,chi2,400,5,leaf5,1,3000,3000,rej dec,5.03333,0.399165
+multi,chi2,400,5,leaf5,1,3000,3000,variance dec,0.490603,0.0105293
+multi,chi2,400,5,leaf5,1,3000,3000,rej corrected dec,4.76667,0.388993
+multi,chi2,400,5,leaf5,1,3000,3000,share dec,0.0131398,0.0016563
+multi,chi2,400,5,leaf5,1,3000,3000,rej conv - fresh,0.633333,0.409444
+multi,chi2,400,5,leaf5,1,3000,3000,rej conv - oneway,0.133333,0.362085
+multi,chi2,400,5,leaf5,1,3000,3000,rej conv - dec,0.333333,0.336595
+multi,chi2,400,5,leaf5,1,3000,3000,rej conv - corrected conv,0.8,0.162645
+multi,chi2,400,5,recipleaf10,1,400,400,rej conv,5,1.08972
+multi,chi2,400,5,recipleaf10,1,400,400,variance conv,0.557036,0.0349306
+multi,chi2,400,5,recipleaf2,1,400,400,rej conv,5,1.08972
+multi,chi2,400,5,recipleaf2,1,400,400,variance conv,0.561068,0.0413152
+multi,chi2,400,5,recipleaf40,1,400,400,rej conv,5,1.08972
+multi,chi2,400,5,recipleaf40,1,400,400,variance conv,0.638824,0.0290799
+multi,chi2,400,5,many,1,400000,400000,rej conv,5.06,0.0346553
+multi,chi2,400,5,many,1,400000,400000,variance conv,0.611752,0.00154599
+multi,chi2,400,5,many,1,400000,400000,rej corrected conv,3.5775,0.0293663
+multi,chi2,400,5,many,1,400000,400000,share conv,0.0397241,0.00129373
+multi,chi2,400,5,many,1,400000,400000,rej oneway,4.92075,0.0342002
+multi,chi2,400,5,many,1,400000,400000,variance oneway,0.693922,0.00190835
+multi,chi2,400,5,many,1,400000,400000,rej fresh,4.934,0.0342438
+multi,chi2,400,5,many,1,400000,400000,variance fresh,0.574194,0.00140326
+multi,chi2,400,5,many,1,400000,400000,rej ring,5.2125,0.0497031
+multi,chi2,400,5,many,1,400000,400000,variance ring,0.713721,0.00272358
+multi,chi2,400,5,many,1,400000,400000,rej own,18.7205,0.0872236
+multi,chi2,400,5,many,1,400000,400000,variance own,0.744057,0.00284975
+multi,chi2,400,5,many,1,400000,400000,rej dec,5.01075,0.0344952
+multi,chi2,400,5,many,1,400000,400000,variance dec,0.53042,0.0013009
+multi,chi2,400,5,many,1,400000,400000,rej corrected dec,3.8295,0.0303432
+multi,chi2,400,5,many,1,400000,400000,share dec,0.0185142,0.000992977
+multi,chi2,400,5,many,1,400000,400000,rej conv - fresh,0.126,0.0391227
+multi,chi2,400,5,many,1,400000,400000,rej conv - oneway,0.13925,0.0375718
+multi,chi2,400,5,many,1,400000,400000,rej ring - oneway,0.29175,0.0531621
+multi,chi2,400,5,many,1,400000,400000,rej conv - dec,0.04925,0.0351078
+multi,chi2,400,5,many,1,400000,400000,rej conv - corrected conv,1.4825,0.0191084
+multi,chi2,400,5,many,1,400000,400000,rej own - conv,13.6605,0.0871234
+multi,chi2,400,5,reciprounds15,1,400,400,rej conv,5.5,1.1399
+multi,chi2,400,5,reciprounds15,1,400,400,variance conv,0.532144,0.036654
+multi,chi2,400,5,reciprounds240,1,400,400,rej conv,5.5,1.1399
+multi,chi2,400,5,reciprounds240,1,400,400,variance conv,0.664298,0.0584303
+multi,chi2,400,5,reciprounds60,1,400,400,rej conv,6,1.18743
+multi,chi2,400,5,reciprounds60,1,400,400,variance conv,0.55583,0.0483816
+multi,chi2,400,5,rounds120,1,2000,2000,rej conv,5.7,0.518416
+multi,chi2,400,5,rounds120,1,2000,2000,variance conv,0.527294,0.0198161
+multi,chi2,400,5,rounds120,1,2000,2000,rej corrected conv,4.35,0.456113
+multi,chi2,400,5,rounds120,1,2000,2000,share conv,0.043916,0.0126898
+multi,chi2,400,5,rounds120,1,2000,2000,rej oneway,4.75,0.475625
+multi,chi2,400,5,rounds120,1,2000,2000,variance oneway,0.641486,0.0258863
+multi,chi2,400,5,rounds120,1,2000,2000,rej fresh,4.6,0.468423
+multi,chi2,400,5,rounds120,1,2000,2000,variance fresh,0.470319,0.0173731
+multi,chi2,400,5,rounds120,1,2000,2000,rej dec,5.35,0.503179
+multi,chi2,400,5,rounds120,1,2000,2000,variance dec,0.465021,0.0171092
+multi,chi2,400,5,rounds120,1,2000,2000,rej corrected dec,4.4,0.458607
+multi,chi2,400,5,rounds120,1,2000,2000,share dec,0.0229114,0.00842725
+multi,chi2,400,5,rounds120,1,2000,2000,rej conv - fresh,1.1,0.556233
+multi,chi2,400,5,rounds120,1,2000,2000,rej conv - oneway,0.95,0.526354
+multi,chi2,400,5,rounds120,1,2000,2000,rej conv - dec,0.35,0.421235
+multi,chi2,400,5,rounds120,1,2000,2000,rej conv - corrected conv,1.35,0.258048
+multi,chi2,400,5,rounds15,1,2000,2000,rej conv,5.45,0.507591
+multi,chi2,400,5,rounds15,1,2000,2000,variance conv,0.501766,0.0133362
+multi,chi2,400,5,rounds15,1,2000,2000,rej corrected conv,4.45,0.461084
+multi,chi2,400,5,rounds15,1,2000,2000,share conv,0.0386506,0.00472745
+multi,chi2,400,5,rounds15,1,2000,2000,rej oneway,4.6,0.468423
+multi,chi2,400,5,rounds15,1,2000,2000,variance oneway,0.554897,0.0144391
+multi,chi2,400,5,rounds15,1,2000,2000,rej fresh,5.35,0.503179
+multi,chi2,400,5,rounds15,1,2000,2000,variance fresh,0.462477,0.0122223
+multi,chi2,400,5,rounds15,1,2000,2000,rej dec,5.35,0.503179
+multi,chi2,400,5,rounds15,1,2000,2000,variance dec,0.450737,0.0114309
+multi,chi2,400,5,rounds15,1,2000,2000,rej corrected dec,5,0.48734
+multi,chi2,400,5,rounds15,1,2000,2000,share dec,0.0164823,0.00253666
+multi,chi2,400,5,rounds15,1,2000,2000,rej conv - fresh,0.1,0.489893
+multi,chi2,400,5,rounds15,1,2000,2000,rej conv - oneway,0.85,0.402665
+multi,chi2,400,5,rounds15,1,2000,2000,rej conv - dec,0.1,0.360548
+multi,chi2,400,5,rounds15,1,2000,2000,rej conv - corrected conv,1,0.222486
+multi,chi2,400,5,rounds240,1,2000,2000,rej conv,5.35,0.503179
+multi,chi2,400,5,rounds240,1,2000,2000,variance conv,0.591755,0.0227487
+multi,chi2,400,5,rounds240,1,2000,2000,rej corrected conv,3.95,0.435544
+multi,chi2,400,5,rounds240,1,2000,2000,share conv,0.0349852,0.0174863
+multi,chi2,400,5,rounds240,1,2000,2000,rej oneway,5,0.48734
+multi,chi2,400,5,rounds240,1,2000,2000,variance oneway,0.740453,0.032008
+multi,chi2,400,5,rounds240,1,2000,2000,rej fresh,4.95,0.485024
+multi,chi2,400,5,rounds240,1,2000,2000,variance fresh,0.53269,0.0203891
+multi,chi2,400,5,rounds240,1,2000,2000,rej dec,5.45,0.507591
+multi,chi2,400,5,rounds240,1,2000,2000,variance dec,0.548317,0.0214169
+multi,chi2,400,5,rounds240,1,2000,2000,rej corrected dec,3.65,0.419331
+multi,chi2,400,5,rounds240,1,2000,2000,share dec,0.019759,0.0133907
+multi,chi2,400,5,rounds240,1,2000,2000,rej conv - fresh,0.4,0.583027
+multi,chi2,400,5,rounds240,1,2000,2000,rej conv - oneway,0.35,0.545379
+multi,chi2,400,5,rounds240,1,2000,2000,rej conv - dec,-0.1,0.441582
+multi,chi2,400,5,rounds240,1,2000,2000,rej conv - corrected conv,1.4,0.262717
+multi,lognormal,400,5,,8,3000,3000,rej conv,6.18333,0.343135
+multi,lognormal,400,5,,8,3000,3000,variance conv,0.893363,0.0825627
+multi,lognormal,400,5,,8,3000,3000,rej corrected conv,4.95,0.305492
+multi,lognormal,400,5,,8,3000,3000,share conv,0.0698353,0.0219092
+multi,lognormal,400,5,,8,3000,3000,rej oneway,5.525,0.319774
+multi,lognormal,400,5,,8,3000,3000,variance oneway,0.854289,0.024597
+multi,lognormal,400,5,,8,3000,3000,rej fresh,5.075,0.300101
+multi,lognormal,400,5,,8,3000,3000,variance fresh,0.59448,0.0166851
+multi,lognormal,400,5,,8,3000,3000,rej dec,5.96667,0.352877
+multi,lognormal,400,5,,8,3000,3000,variance dec,0.6492,0.0282642
+multi,lognormal,400,5,,8,3000,3000,rej conv - fresh,1.10833,0.279708
+multi,lognormal,400,5,,8,3000,3000,rej conv - oneway,0.658333,0.19754
+multi,lognormal,400,5,,8,3000,3000,rej conv - dec,0.216667,0.150871
+multi,lognormal,400,5,,8,3000,3000,rej conv - corrected conv,1.23333,0.0902153
+multi,signs,400,5,,8,3000,3000,rej conv,4.89167,0.313542
+multi,signs,400,5,,8,3000,3000,variance conv,0.496946,0.0112453
+multi,signs,400,5,,8,3000,3000,rej corrected conv,4.35833,0.296662
+multi,signs,400,5,,8,3000,3000,share conv,-0.00178385,0.00446614
+multi,signs,400,5,,8,3000,3000,rej oneway,5.075,0.302636
+multi,signs,400,5,,8,3000,3000,variance oneway,0.585574,0.0127163
+multi,signs,400,5,,8,3000,3000,rej fresh,5.18333,0.314746
+multi,signs,400,5,,8,3000,3000,variance fresh,0.466642,0.0106643
+multi,signs,400,5,,8,3000,3000,rej dec,4.9125,0.315118
+multi,signs,400,5,,8,3000,3000,variance dec,0.491415,0.0110898
+multi,signs,400,5,,8,3000,3000,rej conv - fresh,-0.291667,0.196955
+multi,signs,400,5,,8,3000,3000,rej conv - oneway,-0.183333,0.167049
+multi,signs,400,5,,8,3000,3000,rej conv - dec,-0.0208333,0.0636003
+multi,signs,400,5,,8,3000,3000,rej conv - corrected conv,0.533333,0.0511226
+multi,signs,400,5,many,1,200000,200000,rej conv,4.664,0.0471512
+multi,signs,400,5,many,1,200000,200000,variance conv,0.60683,0.00209581
+multi,signs,400,5,many,1,200000,200000,rej corrected conv,3.3645,0.0403194
+multi,signs,400,5,many,1,200000,200000,share conv,-0.00228406,0.00174988
+multi,signs,400,5,many,1,200000,200000,rej oneway,4.6685,0.0471728
+multi,signs,400,5,many,1,200000,200000,variance oneway,0.68139,0.00252088
+multi,signs,400,5,many,1,200000,200000,rej fresh,4.788,0.0477428
+multi,signs,400,5,many,1,200000,200000,variance fresh,0.569018,0.00195466
+multi,signs,400,5,many,1,200000,200000,rej dec,4.604,0.0468617
+multi,signs,400,5,many,1,200000,200000,variance dec,0.600411,0.00206647
+multi,signs,400,5,many,1,200000,200000,rej conv - fresh,-0.124,0.0529898
+multi,signs,400,5,many,1,200000,200000,rej conv - oneway,-0.0045,0.0517904
+multi,signs,400,5,many,1,200000,200000,rej conv - dec,0.06,0.0384055
+multi,signs,400,5,many,1,200000,200000,rej conv - corrected conv,1.2995,0.025324
+multi,t4,400,5,,8,3000,3000,rej conv,4.89583,0.306265
+multi,t4,400,5,,8,3000,3000,variance conv,0.570503,0.0128744
+multi,t4,400,5,,8,3000,3000,rej corrected conv,4.20417,0.281293
+multi,t4,400,5,,8,3000,3000,share conv,0.00187832,0.0049172
+multi,t4,400,5,,8,3000,3000,rej oneway,4.95,0.302178
+multi,t4,400,5,,8,3000,3000,variance oneway,0.665439,0.0154482
+multi,t4,400,5,,8,3000,3000,rej fresh,4.74167,0.29914
+multi,t4,400,5,,8,3000,3000,variance fresh,0.503882,0.0114464
+multi,t4,400,5,,8,3000,3000,rej dec,4.925,0.308229
+multi,t4,400,5,,8,3000,3000,variance dec,0.557537,0.0121168
+multi,t4,400,5,,8,3000,3000,rej conv - fresh,0.154167,0.204996
+multi,t4,400,5,,8,3000,3000,rej conv - oneway,-0.0541667,0.173353
+multi,t4,400,5,,8,3000,3000,rej conv - dec,-0.0291667,0.0767146
+multi,t4,400,5,,8,3000,3000,rej conv - corrected conv,0.691667,0.061069
+pilot,chi2,400,1,,8,3000,3000,rej conv,5.45,0.341049
+pilot,chi2,400,1,,8,3000,3000,variance conv,0.829528,0.0193253
+pilot,chi2,400,1,,8,3000,3000,rej corrected conv,4.8625,0.323582
+pilot,chi2,400,1,,8,3000,3000,share conv,0.0552625,0.00855105
+pilot,chi2,400,1,,8,3000,3000,rej oneway,5.05417,0.329366
+pilot,chi2,400,1,,8,3000,3000,variance oneway,0.899694,0.0214197
+pilot,chi2,400,1,,8,3000,3000,rej fresh,5,0.333437
+pilot,chi2,400,1,,8,3000,3000,variance fresh,0.76799,0.0165292
+pilot,chi2,400,1,,8,3000,3000,rej dec,5.32083,0.350432
+pilot,chi2,400,1,,8,3000,3000,variance dec,0.769972,0.0203895
+pilot,chi2,400,1,,8,3000,3000,rej conv - fresh,0.45,0.243246
+pilot,chi2,400,1,,8,3000,3000,rej conv - oneway,0.395833,0.163936
+pilot,chi2,400,1,,8,3000,3000,rej conv - dec,0.129167,0.145218
+pilot,chi2,400,1,,8,3000,3000,rej conv - corrected conv,0.5875,0.0580907
+pilot,chi2,400,1,recip,3,400,400,rej conv,4.75,0.938666
+pilot,chi2,400,1,recip,3,400,400,variance conv,0.987716,0.0651168
+real:earnings,boot,616,6,,4,2000,2000,rej conv,4.3,0.373922
+real:earnings,boot,616,6,,4,2000,2000,variance conv,1.16935,0.0390866
+real:earnings,boot,616,6,,4,2000,2000,rej corrected conv,3.575,0.334267
+real:earnings,boot,616,6,,4,2000,2000,share conv,0.00355619,0.0274891
+real:earnings,boot,616,6,,4,2000,2000,rej oneway,4.175,0.346009
+real:earnings,boot,616,6,,4,2000,2000,variance oneway,1.15911,0.0340346
+real:earnings,boot,616,6,,4,2000,2000,rej fresh,4.3875,0.372785
+real:earnings,boot,616,6,,4,2000,2000,variance fresh,0.924359,0.023784
+real:earnings,boot,616,6,,4,2000,2000,rej dec,4.5875,0.401103
+real:earnings,boot,616,6,,4,2000,2000,variance dec,0.874038,0.0219275
+real:earnings,boot,616,6,,4,2000,2000,rej conv - fresh,-0.0875,0.314488
+real:earnings,boot,616,6,,4,2000,2000,rej conv - oneway,0.125,0.249984
+real:earnings,boot,616,6,,4,2000,2000,rej conv - dec,-0.2875,0.218208
+real:earnings,boot,616,6,,4,2000,2000,rej conv - corrected conv,0.725,0.10482
+real:smoking,boot,807,6,,4,2000,2000,rej conv,5.2875,0.401858
+real:smoking,boot,807,6,,4,2000,2000,variance conv,0.790894,0.0194749
+real:smoking,boot,807,6,,4,2000,2000,rej corrected conv,4.45,0.362852
+real:smoking,boot,807,6,,4,2000,2000,share conv,0.0506609,0.00488409
+real:smoking,boot,807,6,,4,2000,2000,rej oneway,5.4875,0.402073
+real:smoking,boot,807,6,,4,2000,2000,variance oneway,0.92697,0.0212498
+real:smoking,boot,807,6,,4,2000,2000,rej fresh,5.4,0.408635
+real:smoking,boot,807,6,,4,2000,2000,variance fresh,0.77872,0.0180775
+real:smoking,boot,807,6,,4,2000,2000,rej dec,5.15,0.416295
+real:smoking,boot,807,6,,4,2000,2000,variance dec,0.720075,0.0178623
+real:smoking,boot,807,6,,4,2000,2000,rej conv - fresh,-0.1125,0.315971
+real:smoking,boot,807,6,,4,2000,2000,rej conv - oneway,-0.2,0.286649
+real:smoking,boot,807,6,,4,2000,2000,rej conv - dec,0.1375,0.247152
+real:smoking,boot,807,6,,4,2000,2000,rej conv - corrected conv,0.8375,0.11233
+real:wage1976,boot,526,6,,4,2000,2000,rej conv,5.65,0.406173
+real:wage1976,boot,526,6,,4,2000,2000,variance conv,1.10474,0.0400438
+real:wage1976,boot,526,6,,4,2000,2000,rej corrected conv,4.8,0.376304
+real:wage1976,boot,526,6,,4,2000,2000,share conv,0.047471,0.00896439
+real:wage1976,boot,526,6,,4,2000,2000,rej oneway,5.625,0.395038
+real:wage1976,boot,526,6,,4,2000,2000,variance oneway,1.17107,0.0346573
+real:wage1976,boot,526,6,,4,2000,2000,rej fresh,5.8875,0.430857
+real:wage1976,boot,526,6,,4,2000,2000,variance fresh,0.953544,0.0255793
+real:wage1976,boot,526,6,,4,2000,2000,rej dec,5.5875,0.424834
+real:wage1976,boot,526,6,,4,2000,2000,variance dec,0.92718,0.0270699
+real:wage1976,boot,526,6,,4,2000,2000,rej conv - fresh,-0.2375,0.360733
+real:wage1976,boot,526,6,,4,2000,2000,rej conv - oneway,0.025,0.270416
+real:wage1976,boot,526,6,,4,2000,2000,rej conv - dec,0.0625,0.20348
+real:wage1976,boot,526,6,,4,2000,2000,rej conv - corrected conv,0.85,0.112977
+real:women1975,boot,428,5,,4,2000,2000,rej conv,5.775,0.413687
+real:women1975,boot,428,5,,4,2000,2000,variance conv,1.44163,0.0393916
+real:women1975,boot,428,5,,4,2000,2000,rej corrected conv,4.65,0.36375
+real:women1975,boot,428,5,,4,2000,2000,share conv,0.072401,0.00995241
+real:women1975,boot,428,5,,4,2000,2000,rej oneway,5.2375,0.392353
+real:women1975,boot,428,5,,4,2000,2000,variance oneway,1.45973,0.0381902
+real:women1975,boot,428,5,,4,2000,2000,rej fresh,4.6375,0.369582
+real:women1975,boot,428,5,,4,2000,2000,variance fresh,1.17271,0.0255611
+real:women1975,boot,428,5,,4,2000,2000,rej dec,6.1125,0.461898
+real:women1975,boot,428,5,,4,2000,2000,variance dec,1.09755,0.0242406
+real:women1975,boot,428,5,,4,2000,2000,rej conv - fresh,1.1375,0.361174
+real:women1975,boot,428,5,,4,2000,2000,rej conv - oneway,0.5375,0.253129
+real:women1975,boot,428,5,,4,2000,2000,rej conv - dec,-0.3375,0.239347
+real:women1975,boot,428,5,,4,2000,2000,rej conv - corrected conv,1.125,0.128665
+multi,chi2,400,5,most replications,4,20000,20000,rej conv,5.14125,0.123612
+multi,chi2,400,5,most replications,4,20000,20000,variance conv,0.516492,0.00516318
+multi,chi2,400,5,most replications,4,20000,20000,rej corrected conv,4.295,0.112108
+multi,chi2,400,5,most replications,4,20000,20000,share conv,0.0485714,0.00432578
+multi,chi2,400,5,most replications,4,20000,20000,rej oneway,4.89875,0.11752
+multi,chi2,400,5,most replications,4,20000,20000,variance oneway,0.610361,0.00721214
+multi,chi2,400,5,most replications,4,20000,20000,rej fresh,4.8575,0.121263
+multi,chi2,400,5,most replications,4,20000,20000,variance fresh,0.481823,0.00476435
+multi,chi2,400,5,most replications,4,20000,20000,rej ring,5.12083,0.218949
+multi,chi2,400,5,most replications,4,20000,20000,variance ring,0.619046,0.0110272
+multi,chi2,400,5,most replications,4,20000,20000,rej own,18.0667,0.394681
+multi,chi2,400,5,most replications,4,20000,20000,variance own,0.528178,0.00999007
+multi,chi2,400,5,most replications,4,20000,20000,rej dec,5.18875,0.128595
+multi,chi2,400,5,most replications,4,20000,20000,variance dec,0.468838,0.00463471
+multi,chi2,400,5,most replications,4,20000,20000,rej corrected dec,4.5,0.214476
+multi,chi2,400,5,most replications,4,20000,20000,share dec,0.0205493,0.00251099
+multi,chi2,400,5,most replications,4,20000,20000,rej conv - fresh,0.28375,0.103005
+multi,chi2,400,5,most replications,4,20000,20000,rej conv - oneway,0.2425,0.0817974
+multi,chi2,400,5,most replications,4,20000,20000,rej ring - oneway,0.222083,0.207249
+multi,chi2,400,5,most replications,4,20000,20000,rej conv - dec,-0.0475,0.0675686
+multi,chi2,400,5,most replications,4,20000,20000,rej conv - corrected conv,0.84625,0.035091
+multi,chi2,400,5,most replications,4,20000,20000,rej own - conv,12.9254,0.381001

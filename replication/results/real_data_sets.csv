@@ -1,0 +1,9 @@
+data,outcome,regressor,n,regressors,skewness,kurtosis,sd_log_variance
+401k,nettfa,inc,2017,5,17.184,502.3,0.70432
+smoking,cigs,educ,807,6,1.5305,5.2279,0.68193
+wage1976,wage,educ,526,6,1.8024,9.7366,0.73849
+women1975,wage,educ,428,5,3.0847,17.777,0.39562
+earnings,annearn,educ,616,6,5.0189,59.094,0.60072
+wage1976m,wage,educ,3010,6,1.1434,6.2217,0.40149
+housing,price,nox,506,8,0.42204,2.7883,0.81457
+gifts,gift,mailsyear,4268,6,1.9134,10.097,1.2878
