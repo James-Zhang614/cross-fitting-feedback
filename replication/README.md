@@ -1,6 +1,6 @@
 # Who Trains Whom? Replication package
 
-Code and results for "Who Trains Whom? Cross-Fitting Feedback and Valid Inference with Machine-Learned Weights".
+Code and results for "Who Trains Whom? Inference with Cross-Fitted Regression Weights".
 
 ## What is here
 
@@ -15,7 +15,7 @@ Code and results for "Who Trains Whom? Cross-Fitting Feedback and Valid Inferenc
 | `code/tests.py` | Quick checks: learners against scikit-learn, exact identities, agreement of the simulation programs |
 | `figures/make_figures.py`, `data/` | Draws Figures 2 to 5 from small CSV files that `tables.py` writes from `results/` |
 | `code/summarize.py`, `tables.py`, `paper_tables.py` | Turn the raw output into the CSV files in `results/`, print compact views, and print the paper's tables |
-| `results/` | Every number that the paper reports, as CSV |
+| `results/` | Archived summaries in CSV, text and JSON |
 
 ## Which program makes what
 
@@ -23,27 +23,31 @@ Code and results for "Who Trains Whom? Cross-Fitting Feedback and Valid Inferenc
 |---|---|---|
 | Table 1 | `labels.py` | `labels.csv` |
 | Table 2, Section 6.1 | `exp01_pilot.py` | `pilot.csv`, `pilot_differences.csv` |
-| Figure 2, Table 6 | `exp02_regime.py` | `growing_sample.csv` |
-| Figure 3, Table 7 | `exp03_grid.py` | `ledger.csv` |
-| Table 3 | `exp04_learners.sh main` and `more` | `learners.csv`, `learner_differences.csv`, `learner_averages.csv` |
-| Figure 4, Section 6.5 | `exp04_learners.sh path`, `recip`, `pilot` | `learners.csv` (tags `leaf*`, `rounds*`, `recip*`) |
-| Table 4, Section 6.6 | `exp04_learners.sh signs`, `tails`, `small`, `grow`, `growmore`, `high`, `pilot`; `exp06_real.sh sims` | `learner_averages.csv`, `learners.csv` |
-| Table 5, Figure 5, Section 7 | `exp06_real.sh data`, `shape.py` | `real_data_sets.csv`, `real_data.csv`, `real_shape.csv` |
+| Figure 2, Table 7 | `exp02_regime.py` | `growing_sample.csv` |
+| Figure 3, Table 8 | `exp03_grid.py` | `ledger.csv` |
+| Table 4 | `exp04_learners.sh main` and `more` | `learners.csv`, `learner_differences.csv`, `learner_averages.csv` |
+| Figure 4, Section 6.6 | `exp04_learners.sh path`, `recip`, `pilot` | `learners.csv` (tags `leaf*`, `rounds*`, `recip*`) |
+| Table 5, Section 6.7 | `exp04_learners.sh signs`, `tails`, `small`, `grow`, `growmore`, `high`, `pilot`; `exp06_real.sh sims` | `learner_averages.csv`, `learners.csv` |
+| Table 6, Figure 5, Section 7 | `exp06_real.sh data`, `shape.py` | `real_data_sets.csv`, `real_data.csv`, `real_shape.csv` |
 | Section 5.3, precision of the correction | `exp04_learners.sh corr`, `exp05_checks.py` | `learners.csv` (tag `corr`), `checks.csv` |
-| Table 8, Remark 3, Appendix A.8 | `exp07_pilot_channel.py`, `pilot_formula.py`, `pilot_cell.py` | `pilot_channel.csv`, `pilot_formula.csv`, `pilot_cell.csv` |
-| Table 9, Section 6.7 | `exp05_checks.py` | `checks.csv` |
-| Table 10 | `independent.py xgb 30000 1` | `second_implementation.txt` |
-| Table 11 | `exp04_learners.sh treemany` | `learners.csv`, `learner_differences.csv` (tag `many`) |
+| Table 9, Remark 3, Appendix A.8 | `exp07_pilot_channel.py`, `pilot_formula.py`, `pilot_cell.py` | `pilot_channel.csv`, `pilot_formula.csv`, `pilot_cell.csv` |
+| Table 10, Section 6.8 | `exp05_checks.py` | `checks.csv` |
+| Table 11 | `independent.py xgb 30000 1` | `second_implementation.txt` |
+| Table 12 | `exp04_learners.sh treemany` | `learners.csv`, `learner_differences.csv` (tag `many`) |
 | Appendix B, first stage in or out of fold | `exp04_learners.sh first` | `first_stage.csv` |
 | Appendix B, linear smoothers | `linear_smoother.py` | `linear_smoother.csv` |
+| Table 13, Section 7 | `exp06_real.sh data` | Earlier `real_data.csv` archive, see caveat below |
+| Table 14, Section 5.4 and Appendix B.5 | [`unstable_selector.py`](code/unstable_selector.py) | [`unstable_selector.json`](results/unstable_selector.json) |
 
-`python code/paper_tables.py` prints the numbers of Tables 1 to 9 and 11 in the order and rounding of the paper.
+Table numbers follow the R3 manuscript. `python code/paper_tables.py` prints the original archived summaries corresponding to Tables 1, 2, 4–10 and 12. The archive does not verify every R3 entry. In particular, its Section 7 medians differ from R3 (see the [repository overview](../README.md)). The original build does not reproduce Table 3 or the finite-graph enumeration.
+
+For Table 14, run `python code/unstable_selector.py` from this directory with NumPy installed. Compare the new `unstable_selector.json` here against the archived file in `results/`. Use the default simulation scale for paper-sized runs. Rates are in percent. The selector experiment is separate from `run_all.sh`.
 
 ## How to run
 
     pip install -r requirements.txt        # Python 3.10 or later, and a C compiler (gcc)
     python code/tests.py                   # quick checks, about a minute
-    sh run_all.sh                          # everything; about ten hours on four cores
+    sh run_all.sh                          # original experiments, about ten hours on four cores
 
 Run all commands from the folder that contains this file. The C files are compiled on first use. Raw output goes to `out/`, which this package does not contain because of its size.
 All random numbers come from fixed seeds, and results do not depend on the number of processes. On another processor architecture the last digits of
