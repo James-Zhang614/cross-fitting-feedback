@@ -21,6 +21,17 @@ mkdir -p rerun-selector
 
 The default run uses 400,000, 200,000 and 100,000 draws per scenario at sample sizes 600, 2,400 and 9,600. Each draw is shared across training assignments. The JSON contains rates in percent, paired differences in percentage points and numerical limiting probabilities.
 
+## R4 additions
+
+[Table 3 program](replication/code/one_residual.py) · [Learner comparison](replication/code/mlexp2.py) · [Summaries](replication/code/summarize2.py) · [Numbers in the paper](replication/results/paper_numbers.txt)
+
+* `one_residual.py` regenerates Table 3 by exact count-based simulation (500,000 samples per row, fixed seeds).
+* The eight real regressions were rerun with fixed seeds and pinned versions. The rerun equals the archived `real_data.csv` byte for byte, and Section 7, Table 13 and Figure 5 of R4 are generated from that one file by `paper_numbers.py` and `tables.py realfig`.
+* `unstable_selector.py` also reports the size of the test that divides by the true standard deviation (Proposition 7).
+* `mlexp2.py` compares learners with and without selection under conventional, one-way and sequential training with three tests (Section 6.9); `mlexp.py ... decomp` adds fresh-data training for the alternative labels, and `summarize2.py` splits the excess rejection rate into shape, level and denominator terms (Section 6.10).
+
+Run them from `replication/` with `sh code/exp08_r4.sh table3`, `compare`, `decomp` and `summary`.
+
 ## Quick checks
 
 Run the following commands from the repository root with Python 3.10 or later and GCC installed.
@@ -43,10 +54,10 @@ python verify.py
 python verify.py --pilot
 ```
 
-The first command compiles the original programs in a temporary directory, runs the learner and simulation tests, prints the two Monte Carlo identity diagnostics, and checks that ten sets of paper tables render from the archived CSVs. It also checks the median signed block ratios in the earlier archive of 40 dataset–learner combinations. Those archived medians (2.590% and 0.743%) differ from the R3 Section 7 values (2.53% and 0.89%). This check uses saved estimates and does not verify the revised medians.
+The first command compiles the original programs in a temporary directory, runs the learner and simulation tests, prints the two Monte Carlo identity diagnostics, and checks that ten sets of paper tables render from the archived CSVs. It also checks the median signed block ratios in the earlier archive of 40 dataset–learner combinations. Those archived medians (2.590% and 0.743%) are the values of R4 Section 7; a rerun with fixed seeds and pinned versions reproduced the archive exactly. The values printed in R3 (2.53% and 0.89%) are not reproduced by this code. This check uses saved estimates.
 
 The second command includes the same checks, then simulates four million paired data sets per error law for three laws with seed 11. It builds new summaries without using the archived pilot CSVs, compares all row labels and numeric columns, and writes the comparison above. The tolerance is 1e-5 relative plus 1e-8 absolute. In the recorded rerun all 609 numeric entries were identical at saved CSV precision. With chi-squared errors, reciprocal pairs rejected 6.290% of the time and cycles 5.279%.
 
 The verification run used Python 3.12 on Linux with NumPy 2.3.5, pandas 2.2.3, SciPy 1.17.0 and scikit-learn 1.8.0. The original package preserves the original dependency specifications. The additional wrapper and documentation were prepared with AI assistance. This rerun covers Experiment 1 and the checks above. It does not certify every other experiment, the mathematical proofs or an independent review by a third party.
 
-To rebuild the original experiments, use a fresh checkout and run `cd replication && sh run_all.sh` as described in the [package guide](replication/README.md). This command writes new results into that checkout. The R3 selector experiment runs separately as shown above. See the package guide for coverage by table. Simulations use the included data generators. The real regressions use data distributed with the Python package `wooldridge`.
+To rebuild the original experiments, use a fresh checkout and run `cd replication && sh run_all.sh` as described in the [package guide](replication/README.md). This command writes new results into that checkout. The R3 selector experiment runs separately as shown above, and the R4 experiments with `sh code/exp08_r4.sh`. See the package guide for coverage by table. Simulations use the included data generators. The real regressions use data distributed with the Python package `wooldridge`.

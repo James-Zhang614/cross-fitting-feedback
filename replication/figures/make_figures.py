@@ -45,7 +45,7 @@ SETS=[('401k','Assets'),('smoking','Smoking'),('wage1976','Wages'),('women1975',
 def real():
     """Figure 5: real regressions. Top: standard error relative to least squares; bottom: estimated hidden share of the variance, by learner"""
     d=data('real'); L=['rf','xgb','nn','sb','lasso']; fig,axs=plt.subplots(2,5,figsize=(W-.12,4.7),sharex='row',sharey=True,layout='constrained'); y=np.arange(len(SETS))
-    M=[('conv',RED,'o','white','Conventional, natural label',-.22),('oneway',BLUE,'^',BLUE,'One-way, natural label',0.),('dec',GREEN,'D',GREEN,'Conventional, decorrelated label',.22)]
+    M=[('conv',RED,'o','white','Conventional, baseline label',-.22),('oneway',BLUE,'^',BLUE,'One-way, baseline label',0.),('dec',GREEN,'D',GREEN,'Conventional, alternative label',.22)]
     for j,l in enumerate(L):
         g=d[d.learner==l].set_index('data').loc[[k for k,_ in SETS]]; a,b=axs[0,j],axs[1,j]; a.axvline(1,color=GREY,lw=.8,zorder=0); b.axvline(0,color=GREY,lw=.8,zorder=0); a.set_title(LEARN[l].replace(' ','\n'))
         for q,c,m,mf,lab,o in M: a.plot(g[q],y+o,m,color=c,mfc=mf,ms=4,mew=.9,label=lab)
@@ -55,7 +55,7 @@ def real():
             for k in range(1,len(SETS)): x.axhline(k-.5,color='#E4E4E4',lw=.6,zorder=0)
     axs[0,0].set_yticks(y,[n for _,n in SETS]); axs[0,0].set_ylim(len(SETS)-.5,-.5); axs[0,0].set_xlim(.25,1.62); axs[1,0].set_xlim(-34,44); axs[0,0].xaxis.set_major_locator(FixedLocator([.5,1,1.5])); axs[1,0].xaxis.set_major_locator(FixedLocator([-20,0,20,40]))
     for x in axs[0]: x.tick_params(labelbottom=True)
-    axs[0,2].set_xlabel('Standard error relative to least squares'); axs[1,2].set_xlabel('Estimated hidden share of the variance (%)'); h,l=axs[0,0].get_legend_handles_labels(); fig.legend(h,l,loc='outside lower center',ncols=3,columnspacing=1.6,handletextpad=.4)
+    axs[0,2].set_xlabel('Standard error relative to least squares'); axs[1,2].set_xlabel('Signed covariance ratio (%)'); h,l=axs[0,0].get_legend_handles_labels(); fig.legend(h,l,loc='outside lower center',ncols=3,columnspacing=1.6,handletextpad=.4)
     letter(axs[0,0],'a',-.62); letter(axs[1,0],'b',-.62); return save(fig,'real')
 def complexity():
     """Figure 4: hidden share against the instability of the learned weights, and variance of the slope along two complexity paths"""

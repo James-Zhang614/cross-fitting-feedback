@@ -16,7 +16,9 @@ settles.  The script reports, on common draws,
 
 for two folds that train each other (exchange), two folds of which only the first is
 trained on the other (sequential), and a three-cycle.
-It also evaluates the limiting rejection probabilities by quadrature.
+It also evaluates the limiting rejection probabilities by quadrature, and the size of
+the test that divides by the true standard deviation of the estimate (two folds that
+train each other, slope selector, normal errors; exact for every n).
 
 Usage:  python unstable_selector.py [scale]     (scale 1.0 = the runs in the paper)
 """
@@ -214,6 +216,28 @@ def limits(r, c0=C0, sgn=1.0):
     return out
 
 
+def true_sd_sizes(c0s=(0.25, 0.5, 0.8, 0.95), K=2, alphas=(0.10, 0.05, 0.01, 0.001)):
+    """Two folds that train each other, slope selector, normal errors: sqrt(n) * estimate has the law of
+    Z + a * e * (R1 + R2), a = c0 / sqrt(K), with R1, R2 half-normal and e a fair sign.  Returns, in per cent, the
+    limiting size of the HC3 test and the exact size of the test that divides by the true standard deviation."""
+    from statistics import NormalDist
+    x = np.arange(0.0, 9.0, 0.01) + 0.005
+    dens = 2.0 * np.exp(-x * x / 2.0) / math.sqrt(2.0 * math.pi) * 0.01
+    S = x[:, None] + x[None, :]
+    Wt = dens[:, None] * dens[None, :]
+    out = []
+    for c0 in c0s:
+        a = c0 / math.sqrt(K)
+        v_hc = math.sqrt(1.0 + 2.0 * c0 ** 2 / K)
+        v_true = math.sqrt(1.0 + c0 ** 2 * (2.0 + 4.0 / math.pi) / K)
+        for alpha in alphas:
+            z = NormalDist().inv_cdf(1.0 - alpha / 2.0)
+            size = lambda t: 100.0 * float(((Phi(a * S - t) + Phi(-a * S - t)) * Wt).sum())
+            out.append(dict(c0=c0, K=K, nominal=100 * alpha, var_true=v_true ** 2, var_marg=v_hc ** 2,
+                            size_hc3_limit=size(z * v_hc), size_true_sd=size(z * v_true)))
+    return out
+
+
 def main(scale=1.0):
     t0 = time.time()
     res = []
@@ -230,8 +254,11 @@ def main(scale=1.0):
                   " ".join("%s hc %.3f rc %.3f seq %.3f" % (c, d["rej_hc"], d["rej_rc"], d["rej_seq"]) for c, d in out.items()),
                   flush=True)
     lim = {"slope_normal": limits(1.0), "var_chi3": limits(2.0 / 3.0, sgn=-1.0), "var_normal": limits(0.0, sgn=-1.0)}
-    json.dump(dict(results=res, limits=lim, c0=C0), open("unstable_selector.json", "w"), indent=1)
+    ts = true_sd_sizes()
+    json.dump(dict(results=res, limits=lim, c0=C0, true_sd=ts), open("unstable_selector.json", "w"), indent=1)
     print(json.dumps(lim, indent=1))
+    for d in ts:
+        print("c0 %.2f nominal %5.1f%%  HC3 limit %.4f  true sd %.4f" % (d["c0"], d["nominal"], d["size_hc3_limit"], d["size_true_sd"]))
 
 
 if __name__ == "__main__":

@@ -1,7 +1,8 @@
 """Learned variance weights under five-fold training designs.
-usage: python mlexp.py DGP LAW N P REPS LEARNER[,LEARNER...] [full|key|share|corr|recip] [options] [tag] [first replication]
+usage: python mlexp.py DGP LAW N P REPS LEARNER[,LEARNER...] [full|key|share|decomp|corr|recip] [options] [tag] [first replication]
 key: conventional, one-way and fresh-data training with the learner's natural label, conventional training with the decorrelated label; the correction from whole folds needs no extra fits
 share: key, with the whole-fold correction for the decorrelated label as well; full: share, with own-sample training and the ring
+decomp: share, with fresh-data training for the decorrelated label as well
 corr: conventional training with corrections from whole folds, blocks and single observations; recip: natural label and blocks only.
 Each replication draws one data set (seeded by its index, so that learners and designs are paired) and evaluates all designs on it."""
 import os
@@ -147,6 +148,7 @@ def replicate(a):
         elif mode=='recip': r['conv '+N]=record(w,allm,None,None,minus(w,N))
         else:
             wf=assemble('conv',N,1); r['conv '+N]=record(w,allm,down(N),other=wf); r['oneway '+N]=record(assemble('oneway',N)); r['fresh '+N]=record(wf); r['conv '+dec]=record(wd,allm,down(dec) if mode!='key' else None)
+            if mode=='decomp': r['fresh '+dec]=record(assemble('conv',dec,1))      # fresh-data training with the decorrelated label (Section 6.10)
         if mode=='full': r['own '+N]=record(assemble('own',N)); r['ring '+N]=record(assemble('ring',N),ringm)
         for k_,v_ in r.items(): out[nm+' '+k_]=v_
     return out
